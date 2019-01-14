@@ -68,10 +68,10 @@ If they do, unscrew/screw the bolts a bit or wiggle a bit.
 
 **Dont apply too much force! This is only a 100g loadcell, if you apply too much force it will stretch the resistorwires too much and break.**
 
-## 4. Add removable top part
+## 4. Snap in removable top part
 
 Make sure to cut away enough of the brim so it fits. Also hold the middle part while pressing it in, to protect the loadcell:
 [[https://cdn.thingiverse.com/renders/5a/70/2e/e3/89/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
-The part is removable so you can replace it when it gets old and dirty.
+The part is removable so you can replace it when it gets old/dirty.
 
