@@ -44,6 +44,7 @@ I only have european measurements:
 **The white part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly. This also means dont pull/push the scale too hard when its complete.**
 
 We're using a 100g loadcell for the greatest precision, but this also means you shouldn't apply much more force than this on it. (300g max or something? someone knows what the general rule of thumb is?)
+
 [[https://cdn.thingiverse.com/renders/23/39/11/fc/63/f3c7595480143d110386802e3cba4ac0_preview_featured.jpg]]
 
 ## 1. Bolt loadcell to middle part
