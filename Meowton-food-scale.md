@@ -41,22 +41,28 @@ I only have european measurements:
 
 # Assembly
 
-**The middle part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly.**
+## 1. Bolt loadcell to middle part
 
-1. Start with the middle part, make sure the arrow points the correct way. Use the 2 bolts to screw it in place:
+Start with the middle part, make sure the arrow points the correct way. Use the 2 bolts to screw it in place:
 [[https://cdn.thingiverse.com/renders/65/3e/9d/18/10/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
-2. Make sure the wires fit nicely through the slit and bolt on the bottom part:
+**The white part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly.**
+
+## 2. Bolt loadcell to bottom part
+
+Fit the wires nicely through the slit and bolt on the bottom part:
 [[https://cdn.thingiverse.com/renders/23/8c/0c/9f/68/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
-3. Make sure both parts are properly aligned and aren't touching each other: 
+## 3. Alignment check
+
+Make sure both parts are properly aligned and aren't touching each other: 
 [[https://cdn.thingiverse.com/renders/f6/72/d1/cd/8a/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
 If they do, unscrew/screw the bolts a bit or wiggle a bit. 
 
 **Dont apply too much force! This is only a 100g loadcell, if you apply too much force it will stretch the resistorwires too much and break.**
 
-4. Add the removable top part.
+## 4. Add removable top part
 
 Make sure to cut away enough of the brim so it fits. Also hold the middle part while pressing it in, to protect the loadcell:
 
