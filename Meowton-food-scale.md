@@ -75,4 +75,3 @@ Make sure to cut away enough of the brim so it fits. Also hold the middle part w
 
 The part is removable so you can replace it when it gets old and dirty.
 
-{% include disqus.html %}
