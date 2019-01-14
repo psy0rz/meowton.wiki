@@ -34,7 +34,12 @@ If you modify the Fusion 360 drawings to fit other types, please share them and 
 
 ## Screws/bolts
 
-* 2x15mm 
+I only have european measurements:
+
+* 4 x M3 Bolt, 15mm length
+* 2 x M3 Nut
+
+
 
 
 
