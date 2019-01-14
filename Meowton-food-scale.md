@@ -39,7 +39,15 @@ I only have european measurements:
 * 4 x M3 Bolt, 15mm length
 * 2 x M3 Nut
 
+# Assembly
 
+**The middle part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly.**
+
+1. Start with the middle part, make sure the arrow points the correct way. Use the 2 bolts to screw it in place:
+[[https://cdn.thingiverse.com/renders/65/3e/9d/18/10/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+
+2. Make sure the wires fit nicely through the slit and bolt on the bottom part:
+[[https://cdn.thingiverse.com/renders/23/8c/0c/9f/68/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
 
 
