@@ -49,6 +49,15 @@ I only have european measurements:
 2. Make sure the wires fit nicely through the slit and bolt on the bottom part:
 [[https://cdn.thingiverse.com/renders/23/8c/0c/9f/68/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
+3. Make sure both parts are properly aligned and aren't touching each other: 
+[[https://cdn.thingiverse.com/renders/f6/72/d1/cd/8a/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+
+If they do, unscrew/screw the bolts a bit or wiggle a bit. 
+
+**Dont apply too much force! This is only a 100g loadcell, if you apply too much force it will stretch the resistorwires too much and break.**
+
+
+
 
 
 
