@@ -3,7 +3,9 @@
 This part will measure the food that the cat eats with great precision.
 ![](https://cdn.thingiverse.com/renders/3f/1f/2a/98/92/8d7b07bbbf718da50504c8dd888d9c30_preview_featured.jpg) 
 
-# 3D printed parts
+# Requirements 
+
+## 3D printed parts
 
 You can find them here: https://www.thingiverse.com/thing:3355640
 
@@ -12,8 +14,6 @@ To protect the very sensitive loadcell, i've made small clearances. If there is 
 Because of this its important to ensure this part is printed smooth and precise. Its also imporant you print the parts with the orientation in the STL file. This ensures that the critical parts are printed on top.
 
 Feel free to improve the design and share it: https://a360.co/2DaCX0t
-
-# Electronics
 
 ## Load cell 
 The most critical part is a 100g loadcell of a specific size.
@@ -31,6 +31,10 @@ If you modify the Fusion 360 drawings to fit other types, please share them and 
 * A HX711 converter board, sources:
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
+
+## Screws/bolts
+
+* 2x15mm 
 
 
 
