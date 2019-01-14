@@ -49,6 +49,7 @@ We're using a 100g loadcell for the greatest precision, but this also means you 
 ## 1. Bolt loadcell to middle part
 
 Start with the middle part, make sure the arrow points the correct way. Use the 2 bolts to screw it in place:
+
 [[https://cdn.thingiverse.com/renders/65/3e/9d/18/10/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
 
