@@ -33,10 +33,14 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 ## [The cat scale](Meowton-cat-scale) module.
 
+[[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
+
 * Can be used without any other modules.
 * Weighs your pets while they are eating.
 * Works with multiple pets, but weights need to be in different ranges. (e.g. never cross each other.)
 * Great to monitor diets and health.
+* Optionally use [[Meowton-database]] to track progress.
+* Optionally use [[Meowton-rfid-scanner]] to track multiple pets with the same weight.
 
 ##############
 # Use cases
