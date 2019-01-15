@@ -35,7 +35,7 @@ The HX711 converts are included in the link above.
 
 Assembly should be quite easy: Click everything together like this:
 
-https://cdn.thingiverse.com/renders/28/30/b7/6b/f0/a3ae48bfeb6861dae7a26b653fe212d6_preview_featured.jpg
+[[https://cdn.thingiverse.com/renders/28/30/b7/6b/f0/a3ae48bfeb6861dae7a26b653fe212d6_preview_featured.jpg]]
 
 Its no problem if you cant slide the bars all the way onto the middle part, as long as they are sturdy enough.
 
