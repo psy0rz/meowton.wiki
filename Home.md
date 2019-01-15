@@ -10,9 +10,6 @@ The whole project is designed with modularity and flexibility in mind. It's perf
 
 Although I created this for cats, I hope someone will soon create a modified version for dogs or other situations. Ill try to update the wiki with links to interesting modified versions.
 
-# Meowton modules
-
-The system modulair, so you can only build and connect what you need for your use case.
 
 These are the modules:
 * [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
@@ -22,12 +19,29 @@ These are the modules:
 * [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast.
 * [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
 
+
+
+# Meowton modules
+
+The system modulair, so you can only build and connect what you need for your use case.
+
+Below we will describe all the modules.
+
+All the modules below need [the electronics module](Meowton-electronics) offcourse.
+
+## [The cat scale](Meowton-cat-scale) module.
+
+* Can be used without any other modules.
+* Weighs your pets while they are eating.
+* Works with multiple pets, but weights need to be in different ranges. (e.g. never cross each other.)
+* Great to monitor diets and health.
+
+##############
 # Use cases
 
 The system supports different usecases, according to your needs.
 
 ## Use case: Full multi-cat dieting system
-
 This is the most complete use case and uses all the modules. It's also the one I currently use to successfully diet one of my cats. 
 
 * Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
