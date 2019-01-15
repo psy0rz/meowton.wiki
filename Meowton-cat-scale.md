@@ -2,7 +2,7 @@
 
 The cat scale will measure the cat with great precision.
 
-[[https://cdn.thingiverse.com/renders/8e/32/dd/ba/26/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+[[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
 # Requirements
 
