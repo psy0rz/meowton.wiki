@@ -17,5 +17,16 @@ These are the modules:
 * [The electronics](Meowton-electronis) to control everything
 * [The database](Meowton-database) to record weight and food intake and create nice graphs.
 
+# Use cases
+
+The system supports different usecases, according to your needs.
+
+## Full multi-cat dieting system
+
+This is the most complete use case and uses all the modules.
+
+
+
+
 
 
