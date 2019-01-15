@@ -1,3 +1,5 @@
+![logo](https://raw.githubusercontent.com/psy0rz/meowton/master/logo/normal.png)
+
 **I'm currently creating this wiki. Keep an eye on it. :) I'm already using the complete system for many months now, so all the stuff below does already exist, but just needs to be uploaded and documented, and refined in some cases.**
 
 # Introduction
