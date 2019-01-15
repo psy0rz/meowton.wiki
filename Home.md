@@ -55,7 +55,7 @@ Modules needed: [[Meowton-food-dispenser]]
 * Doesn't measure anything, so the quota is in 'portions'.
 * Works best with one cat.
 
-## Use case: Measured food dispenser
+## Use case: Measuring food dispenser
 
 **Work in progress**
 
