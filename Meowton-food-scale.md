@@ -24,7 +24,7 @@ You can find it here: https://www.aliexpress.com/item/0-100g-200g-300g-750g-Elec
 
 If anyone knows if this is a specific size or type, let me know. Other types are welcome as well. Internally I call this "type 3".
 
-If you modify the Fusion 360 drawings to fit other types, please share them and let me know so i can update the wiki.
+I made the fusion 360 quite parametric, so adjusting it for other loadcells should be easy. If you modify the Fusion 360 drawings to fit other types, please share them and let me know so i can update the wiki.
 
 ## Electronics
 
