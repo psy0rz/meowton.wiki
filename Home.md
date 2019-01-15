@@ -1,4 +1,4 @@
-**I'm currently creating this wiki. Keep an eye on it. :) I'm already using the complete system for many months now, so all the stuff below does already exist, but just needs to be uploaded and documented. **
+**I'm currently creating this wiki. Keep an eye on it. :) I'm already using the complete system for many months now, so all the stuff below does already exist, but just needs to be uploaded and documented.**
 
 # Introduction
 
@@ -8,15 +8,17 @@ The whole project is designed with modularity and flexibility in mind. It's perf
 
 Although I created this for cats, I hope someone will soon create a modified version for dogs or other situations. Ill try to update the wiki with links to interesting modified versions.
 
-# Technical introduction
+# Meowton modules
+
+The system is setup modulair, so you can only build what you need for your use case.
 
 These are the modules:
 * [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
 * [The food dispenser](Meowton-food-dispenser) to automatically dispense food according to your pets diet.
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating.
 * [The electronics](Meowton-electronis) to control everything
-* [The database](Meowton-database) to record weight and food intake and create nice graphs.
-* [The RFID scanner](Meowton-rfid-scanner) to identify your pet. (not created yet)
+* [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana)
+* [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
 
 # Use cases
 
@@ -24,11 +26,14 @@ The system supports different usecases, according to your needs.
 
 ## Full multi-cat dieting system
 
-This is the most complete use case and uses all the modules:
+This is the most complete use case and uses all the modules. It's also the one I currently use to successfully diet one of my cats. 
 
-* 
-
-
+* Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
+* The scale will identify the cat by its weight. (No RFID support yet)
+* As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
+* The food scale measures exactly how much your cat eats and updates the quota.
+* When the cat leaves the scale, the collected data will be send to the database. 
+* When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
 
 
 
