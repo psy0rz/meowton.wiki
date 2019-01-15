@@ -42,6 +42,15 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Optionally use [[Meowton-database]] to track progress.
 * Optionally use [[Meowton-rfid-scanner]] to track multiple pets with the same weight.
 
+## [The food dispenser](Meowton-food-dispenser) module
+
+* Can spread a daily food quota out over the whole day.
+* Can dispense fairly small portions. (a few grams) 
+* Optionally use [[Meowton-food-scale]] to track actual grams that are dispensed and eaten.
+* Optionally use [[Meowton-rfid-scanner]] to track multiple pets with the same weight.
+
+
+
 ##############
 # Use cases
 
@@ -58,24 +67,6 @@ This is the most complete use case and uses all the modules. It's also the one I
 * When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
 * Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
 
-## Use case: Simple cat scale
-
-Modules needed: [[Meowton-cat-scale]], [[Meowton-database]] (optional)
-
-* Weighs your cats while they are eating.
-* Works with multiple cats.
-* Great to monitor diets and health.
-
-## Use case: Simple food dispenser
-
-**Work in progress**
-
-Modules needed: [[Meowton-food-dispenser]]
-
-* Can dispense food at certain times.
-* Can spread a daily quota out over the whole day.
-* Doesn't measure anything, so the quota is in 'portions'.
-* Works best with one cat.
 
 ## Use case: Measuring food dispenser
 
