@@ -29,11 +29,12 @@ The system supports different usecases, according to your needs.
 This is the most complete use case and uses all the modules. It's also the one I currently use to successfully diet one of my cats. 
 
 * Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
-* The scale will identify the cat by its weight. (No RFID support yet)
+* The scale will identify the cat by its weight. (No RFID support yet, so the weights of the cats should be in different ranges)
 * As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
 * The food scale measures exactly how much your cat eats and updates the quota.
 * When the cat leaves the scale, the collected data will be send to the database. 
 * When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
+* Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
 
 ## Simple food dispenser
 
@@ -54,5 +55,16 @@ Modules needed: [[Meowton-food-dispenser]], [[Meowton-food-scale]]
 * Can spread a daily quota out over the whole day.
 * Measures whats actually eating, so the quota is in grams.
 * Works best for one cat.
+
+## Simple cat scale
+
+**Work in progress**
+
+Modules needed: [[Meowton-cat-scale]], [[Meowton-database]] (optional)
+
+* Weighs your cats while they are eating.
+* Works with multiple cats.
+* Great to monitor diets and health.
+
 
 
