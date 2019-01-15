@@ -4,7 +4,7 @@
 
 # Introduction
 
-[[https://cdn.thingiverse.com/renders/07/86/6e/bf/4e/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+[[https://cdn.thingiverse.com/renders/46/2a/fd/84/41/26297a73e9c0a18b2d931fa420fa695f_preview_featured.jpg]]
 
 The Meowton project was designed to measure the weight of your pets and automatically feed your pets according to their diets. 
 
