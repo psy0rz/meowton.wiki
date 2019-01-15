@@ -63,7 +63,7 @@ Modules needed: [[Meowton-food-dispenser]], [[Meowton-food-scale]], [[Meowton-da
 
 * Can dispense food at certain times.
 * Can spread a daily quota out over the whole day.
-* Measures whats actually eating, so the quota is in grams.
+* Measures how much is actually eaten, so the quota is in grams.
 * The database will show you how much and when the cat is eating.
 * Works best with one cat.
 
