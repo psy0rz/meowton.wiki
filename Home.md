@@ -16,7 +16,7 @@ These are the modules:
 * [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
 * [The food dispenser](Meowton-food-dispenser) to automatically dispense food according to your pets diet.
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating.
-* [The electronics](Meowton-electronis) to control everything
+* [The electronics](Meowton-electronics) to control everything
 * [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana)
 * [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
 
@@ -35,6 +35,24 @@ This is the most complete use case and uses all the modules. It's also the one I
 * When the cat leaves the scale, the collected data will be send to the database. 
 * When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
 
+## Simple food dispenser
 
+Modules needed: [[Meowton-food-dispenser]]
+
+* Can dispense food at certain times.
+* Can spread a daily quota out over the whole day.
+* Doesn't measure anything, so the quota is in 'portions'.
+* Works best for one cat.
+
+## Measured food dispenser
+
+**Work in progress**
+
+Modules needed: [[Meowton-food-dispenser]], [[Meowton-food-scale]]
+
+* Can dispense food at certain times.
+* Can spread a daily quota out over the whole day.
+* Measures whats actually eating, so the quota is in grams.
+* Works best for one cat.
 
 
