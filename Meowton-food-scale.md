@@ -1,7 +1,7 @@
 # Description
 
 This part will measure the food that the cat eats with great precision.
-![](https://cdn.thingiverse.com/renders/56/c1/c5/80/47/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg) 
+![](https://cdn.thingiverse.com/renders/cb/de/8c/d7/08/9a15b003d0758f80b5d012bab71e1df4_preview_featured.jpg) 
 
 # Requirements 
 
