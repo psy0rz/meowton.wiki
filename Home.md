@@ -35,7 +35,6 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 [[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
-* Can be used without any other modules.
 * Weighs your pets while they are eating.
 * Works with multiple pets, but weights need to be in different ranges. (e.g. never cross each other.)
 * Great to monitor diets and health.
@@ -46,8 +45,9 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 * Can spread a daily food quota out over the whole day.
 * Can dispense fairly small portions. (a few grams) 
-* Optionally use [[Meowton-food-scale]] to track actual grams that are dispensed and eaten.
-* Optionally use [[Meowton-rfid-scanner]] to track multiple pets with the same weight.
+* Optionally use [[Meowton-food-scale]] to track weight that is dispensed and eaten.
+* To feed/diet multiple cats and also prevent "cheating" by food stealing, combine with [[Meowton-cat-scale]] and [[Meowton-food-scale]].
+
 
 
 
