@@ -2,7 +2,7 @@
 
 # Introduction
 
-The Meowton project was designed to measure the weight of your pets and automatically feed your pets according to their diets.
+The Meowton project was designed to measure the weight of your pets and automatically feed your pets according to their diets. 
 
 The whole project is designed with modularity and flexibility in mind. It's perfectly possible to only use parts of this project and modify things for your situation.
 
@@ -10,8 +10,12 @@ Although I created this for cats, I hope someone will soon create a modified ver
 
 # Technical introduction
 
+These are the modules:
+* [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
+* [The food dispenser](Meowton-food-dispenser) to automatically dispense food according to your pets diet.
+* [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating.
+* [The electronics](Meowton-electronis) to control everything
+* [The database](Meowton-database) to record weight and food intake and create nice graphs.
 
 
 
-
-[[Meowton-food-scale]]
