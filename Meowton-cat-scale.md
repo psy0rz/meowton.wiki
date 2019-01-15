@@ -8,7 +8,7 @@ The cat scale will measure the cat with great precision.
 
 ## 3D printed parts
 
-You can find them here: https://www.thingiverse.com/thing:3355640
+You can find them here: https://www.thingiverse.com/thing:3356816
 
 Its important that the long bars are printed in the correct Z-axis orientation. This ensures optimal strength for holding the loadcells in place. Tested with a 6Kg cat for a few months now ;)
 
