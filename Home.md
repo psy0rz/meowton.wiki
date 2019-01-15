@@ -1,4 +1,4 @@
-**I'm currently creating this wiki. Keep an eye on it. :)**
+**I'm currently creating this wiki. Keep an eye on it. :) I'm already using the complete system for many months now, so all the stuff below does already exist, but just needs to be uploaded and documented. **
 
 # Introduction
 
@@ -16,6 +16,7 @@ These are the modules:
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating.
 * [The electronics](Meowton-electronis) to control everything
 * [The database](Meowton-database) to record weight and food intake and create nice graphs.
+* [The RFID scanner](Meowton-rfid-scanner) to identify your pet. (not created yet)
 
 # Use cases
 
@@ -23,7 +24,9 @@ The system supports different usecases, according to your needs.
 
 ## Full multi-cat dieting system
 
-This is the most complete use case and uses all the modules.
+This is the most complete use case and uses all the modules:
+
+* 
 
 
 
