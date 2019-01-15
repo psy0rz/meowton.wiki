@@ -24,7 +24,7 @@ These are the modules:
 
 The system supports different usecases, according to your needs.
 
-## Full multi-cat dieting system
+## Use case: Full multi-cat dieting system
 
 This is the most complete use case and uses all the modules. It's also the one I currently use to successfully diet one of my cats. 
 
@@ -36,29 +36,7 @@ This is the most complete use case and uses all the modules. It's also the one I
 * When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
 * Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
 
-## Simple food dispenser
-
-Modules needed: [[Meowton-food-dispenser]]
-
-* Can dispense food at certain times.
-* Can spread a daily quota out over the whole day.
-* Doesn't measure anything, so the quota is in 'portions'.
-* Works best for one cat.
-
-## Measured food dispenser
-
-**Work in progress**
-
-Modules needed: [[Meowton-food-dispenser]], [[Meowton-food-scale]]
-
-* Can dispense food at certain times.
-* Can spread a daily quota out over the whole day.
-* Measures whats actually eating, so the quota is in grams.
-* Works best for one cat.
-
-## Simple cat scale
-
-**Work in progress**
+## Use case: Simple cat scale
 
 Modules needed: [[Meowton-cat-scale]], [[Meowton-database]] (optional)
 
@@ -66,5 +44,26 @@ Modules needed: [[Meowton-cat-scale]], [[Meowton-database]] (optional)
 * Works with multiple cats.
 * Great to monitor diets and health.
 
+## Use case: Simple food dispenser
 
+**Work in progress**
+
+Modules needed: [[Meowton-food-dispenser]]
+
+* Can dispense food at certain times.
+* Can spread a daily quota out over the whole day.
+* Doesn't measure anything, so the quota is in 'portions'.
+* Works best with one cat.
+
+## Use case: Measured food dispenser
+
+**Work in progress**
+
+Modules needed: [[Meowton-food-dispenser]], [[Meowton-food-scale]], [[Meowton-database]] (optional)
+
+* Can dispense food at certain times.
+* Can spread a daily quota out over the whole day.
+* Measures whats actually eating, so the quota is in grams.
+* The database will show you how much and when the cat is eating.
+* Works best with one cat.
 
