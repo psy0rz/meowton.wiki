@@ -10,7 +10,7 @@ Although I created this for cats, I hope someone will soon create a modified ver
 
 # Meowton modules
 
-The system is setup modulair, so you can only build what you need for your use case.
+The system modulair, so you can only build and connect what you need for your use case.
 
 These are the modules:
 * [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
