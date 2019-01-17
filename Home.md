@@ -31,7 +31,7 @@ Below we will describe all the modules.
 
 All the modules below need [the electronics module](Meowton-electronics) offcourse.
 
-## [The cat scale](Meowton-cat-scale) module.
+## The cat scale
 
 [[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
@@ -42,7 +42,9 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Optionally use [[Meowton-rfid-scanner]] to track multiple pets with the same weight.
 * Can be used as a general purpose precision scale. (max 20kg?)
 
-## [The food dispenser](Meowton-food-dispenser) module
+[Build instructions.](Meowton-cat-scale)
+
+## The food dispenser
 
 [[https://cdn.thingiverse.com/renders/49/e5/c4/00/04/75ec2c85d9f971e1ca8440b03eab5ac7_preview_featured.jpg]]
 
@@ -51,7 +53,9 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Optionally use [[Meowton-food-scale]] to track actual weight of the food that is eaten.
 * To feed/diet multiple cats and also prevent "cheating" by food stealing, combine with [[Meowton-cat-scale]] and [[Meowton-food-scale]].
 
-## [The food scale](Meowton-food-scale)
+[Build instructions.](Meowton-food-dispenser)
+
+## The food scale
 
 [[https://cdn.thingiverse.com/renders/cb/de/8c/d7/08/9a15b003d0758f80b5d012bab71e1df4_preview_featured.jpg]]
 
@@ -60,7 +64,9 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Is build to measure small portions (fits up to 10g?), so should be used in combination with [[Meowton-food-dispenser]].
 * Can be used as standalone generic purpose precision scale.
 
-## [The database](Meowton-database)
+[Build instructions.](Meowton-food-scale)
+
+## The database
 
 [[https://raw.githubusercontent.com/psy0rz/meowton/master/graphs/Selection_025.png]]
 
@@ -69,7 +75,9 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * TODO: I'll try to provide a public database that can be used for free.
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
 
-## [The electronics](Meowton-electronics) 
+[Build instructions.](Meowton-database)
+
+## The electronics
 
 [[https://raw.githubusercontent.com/psy0rz/meowton/master/examples/display.jpg]]
 
@@ -78,10 +86,9 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Based on one ESP32 with micropython.
 * Currently using a breadboard, but i'll start working on a nice PCB.
 
+[Build instructions.](Meowton-electronics) 
 
-
-
-## [The RFID scanner](Meowton-rfid-scanner)
+## The RFID scanner
 
 * Can be used to identify pets if their weight is similar.
 
@@ -95,6 +102,7 @@ There are other commercial products that use their own solution and coils. Maybe
 
 Tips and help are welcome.
 
+[More info](Meowton-rfid-scanner)
 
 ##############
 # Use cases
