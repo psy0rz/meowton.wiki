@@ -75,7 +75,7 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * TODO: I'll try to provide a public database that can be used for free.
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
 
-[Build instructions.](Meowton-database)
+[More info.](Meowton-database)
 
 ## The electronics
 
@@ -104,13 +104,11 @@ Tips and help are welcome.
 
 [More info](Meowton-rfid-scanner)
 
-##############
-# Use cases
+# How does it work?
 
-The system supports different usecases, according to your needs.
+The full system uses all the modules and is the one i currently use to successfully diet one of my cats. 
 
-## Use case: Full multi-cat dieting system
-This is the most complete use case and uses all the modules. It's also the one I currently use to successfully diet one of my cats. 
+This is how it work:
 
 * Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
 * The scale will identify the cat by its weight. (No RFID support yet, so the weights of the cats should be in different ranges)
@@ -120,16 +118,4 @@ This is the most complete use case and uses all the modules. It's also the one I
 * When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
 * Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
 
-
-## Use case: Measuring food dispenser
-
-**Work in progress**
-
-Modules needed: [[Meowton-food-dispenser]], [[Meowton-food-scale]], [[Meowton-database]] (optional)
-
-* Can dispense food at certain times.
-* Can spread a daily quota out over the whole day.
-* Measures how much is actually eaten, so the quota is in grams.
-* The database will show you how much and when the cat is eating.
-* Works best with one cat.
 
