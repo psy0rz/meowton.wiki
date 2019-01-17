@@ -60,6 +60,14 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Is build to measure small portions (fits up to 10g?), so should be used in combination with [[Meowton-food-dispenser]].
 * Can be used as standalone generic purpose precision scale.
 
+## [The database](Meowton-database)
+
+[[https://raw.githubusercontent.com/psy0rz/meowton/master/graphs/Selection_025.png]]
+
+* Can collect food and weight stats.
+* Uses InfluxDB and Grafana.
+* TODO: I'll try to provide a public database that can be used for free.
+* Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
 
 ##############
 # Use cases
