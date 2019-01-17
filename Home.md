@@ -40,8 +40,11 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Great to monitor diets and health.
 * Optionally use [[Meowton-database]] to track progress.
 * Optionally use [[Meowton-rfid-scanner]] to track multiple pets with the same weight.
+* Can be used as a general purpose precision scale. (max 20kg?)
 
 ## [The food dispenser](Meowton-food-dispenser) module
+
+[[https://cdn.thingiverse.com/renders/49/e5/c4/00/04/75ec2c85d9f971e1ca8440b03eab5ac7_preview_featured.jpg]]
 
 * Can spread a daily food quota out over the whole day.
 * Can dispense fairly small portions. (a few grams) 
@@ -50,9 +53,11 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 ## [The food scale](Meowton-food-scale)
 
+[[https://cdn.thingiverse.com/renders/cb/de/8c/d7/08/9a15b003d0758f80b5d012bab71e1df4_preview_featured.jpg]]
+
 * Can measure amount of eaten food in realtime.
 * Is precise enough to measure weight of individual food chunks.
-* Is build to measure small portions (up to 10g?), so should be used in combination with [[Meowton-food-dispenser]].
+* Is build to measure small portions (fits up to 10g?), so should be used in combination with [[Meowton-food-dispenser]].
 * Can be used as standalone generic purpose precision scale.
 
 
