@@ -69,6 +69,17 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * TODO: I'll try to provide a public database that can be used for free.
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
 
+[The electronics](Meowton-electronics) 
+
+[[https://raw.githubusercontent.com/psy0rz/meowton/master/examples/display.jpg]]
+
+* Always required, unless you use something else.
+* Display is optional.
+* Based on one ESP32 with micropython.
+* Currently using a breadboard, but i'll start working on a nice PCB.
+
+
+
 
 ## [The RFID scanner](Meowton-rfid-scanner)
 
@@ -80,7 +91,7 @@ This was the best reader i could find: https://www.aliexpress.com/item/134-2K-Lo
 
 Its quite expensive and i still wasnt able to read the chip reliable during eating. Have to do some more reseach and testing. 
 
-There are other commercial products that use their own solution and coils. Maybe print and wind our own huge coil that the cat can step though? Or under the scale?
+There are other commercial products that use their own solution and coils. Maybe print and wind our own huge coil that the cat can step through? Or under the scale?
 
 Tips and help are welcome.
 
