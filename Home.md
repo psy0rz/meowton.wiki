@@ -21,11 +21,8 @@ The full system uses all the modules mentioned below and is the one i currently 
 * As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
 * The food scale measures exactly how much your cat eats and updates the quota.
 * When the cat leaves the scale, the collected data will be send to the database. 
-* When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
+* When all the cats have a positive quota, the system will also dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
 * Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
-
-
-
 
 # Meowton modules
 
