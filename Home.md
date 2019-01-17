@@ -12,6 +12,22 @@ The whole project is designed with modularity and flexibility in mind. It's perf
 
 Although I created this for cats, I hope someone will soon create a modified version for dogs or other situations. Ill try to update the wiki with links to interesting modified versions.
 
+# How does it work?
+
+The full system uses all the modules mentioned below and is the one i currently use to successfully diet one of my cats:
+
+* Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
+* The scale will identify the cat by its weight. (No RFID support yet, so the weights of the cats should be in different ranges)
+* As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
+* The food scale measures exactly how much your cat eats and updates the quota.
+* When the cat leaves the scale, the collected data will be send to the database. 
+* When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
+* Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
+
+
+
+
+# Meowton modules
 
 These are the modules:
 * [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
@@ -20,10 +36,6 @@ These are the modules:
 * [The electronics](Meowton-electronics) to control everything and show stuff on a display.
 * [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast.
 * [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
-
-
-
-# Meowton modules
 
 The system modulair, so you can only build and connect what you need for your use case.
 
@@ -103,19 +115,4 @@ There are other commercial products that use their own solution and coils. Maybe
 Tips and help are welcome.
 
 [More info](Meowton-rfid-scanner)
-
-# How does it work?
-
-The full system uses all the modules and is the one i currently use to successfully diet one of my cats. 
-
-This is how it work:
-
-* Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
-* The scale will identify the cat by its weight. (No RFID support yet, so the weights of the cats should be in different ranges)
-* As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
-* The food scale measures exactly how much your cat eats and updates the quota.
-* When the cat leaves the scale, the collected data will be send to the database. 
-* When all the cats have a positive quota, the system will dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
-* Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
-
 
