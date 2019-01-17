@@ -82,6 +82,8 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 [[https://raw.githubusercontent.com/psy0rz/meowton/master/graphs/Selection_025.png]]
 
 * Can collect food and weight stats.
+* The green area shows save weight change range. (+/- 1% of body weight)
+* The yellow dots are the amount of food eaten per day.
 * Uses InfluxDB and Grafana.
 * TODO: I'll try to provide a public database that can be used for free.
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
