@@ -57,7 +57,7 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 ## The food dispenser
 
-[[https://cdn.thingiverse.com/renders/49/e5/c4/00/04/75ec2c85d9f971e1ca8440b03eab5ac7_preview_featured.jpg]]
+[[https://raw.githubusercontent.com/psy0rz/meowton/master/examples/fooddispenser.jpg]]
 
 * Can spread a daily food quota out over the whole day.
 * Can dispense fairly small portions. (a few grams) 
