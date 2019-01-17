@@ -17,7 +17,7 @@ These are the modules:
 * [The cat scale](Meowton-cat-scale) to measure your pets while it's eating.
 * [The food dispenser](Meowton-food-dispenser) to automatically dispense food according to your pets diet.
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating.
-* [The electronics](Meowton-electronics) to control everything
+* [The electronics](Meowton-electronics) to control everything and show stuff on a display.
 * [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast.
 * [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
 
@@ -68,6 +68,20 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Uses InfluxDB and Grafana.
 * TODO: I'll try to provide a public database that can be used for free.
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
+
+
+[The RFID scanner](Meowton-rfid-scanner)
+
+* Can be used to identify pets if their weight is similar.
+
+Still a work in progress: Reading a pet-rfid-chip while they are eating is a bit difficult but should be possible. If someone has tips, they are welcome. 
+
+This was the best reader i could find: https://www.aliexpress.com/item/134-2K-Long-distance-RFID-AGV-Animal-Tag-Reader-Module-TTL-Interface-ISO11784-85-FDX-B/32833759686.html?spm=a2g0s.9042311.0.0.27424c4dm3EOa9
+
+Its quite expensive and i still wasnt able to read the chip reliable during eating. Have to do some more reseach and test. There are other commercial products that use their own solution and coils.
+
+Tips and help are welcome.
+
 
 ##############
 # Use cases
