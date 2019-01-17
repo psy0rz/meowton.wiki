@@ -69,7 +69,7 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * TODO: I'll try to provide a public database that can be used for free.
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
 
-[The electronics](Meowton-electronics) 
+## [The electronics](Meowton-electronics) 
 
 [[https://raw.githubusercontent.com/psy0rz/meowton/master/examples/display.jpg]]
 
