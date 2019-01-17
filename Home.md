@@ -83,7 +83,7 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 * Can collect food and weight stats.
 * The white line shows average weight measured each day.
-* The green area shows safe weight change range. (currently +/- 1% of body weight)
+* The green area shows safe weight change range. (currently +/- 1% of body weight per week)
 * The yellow dots is the total of amount of food eaten per day.
 * Uses InfluxDB and Grafana.
 * TODO: I'll try to provide a public database that can be used for free.
