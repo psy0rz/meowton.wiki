@@ -45,10 +45,15 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 
 * Can spread a daily food quota out over the whole day.
 * Can dispense fairly small portions. (a few grams) 
-* Optionally use [[Meowton-food-scale]] to track weight that is dispensed and eaten.
+* Optionally use [[Meowton-food-scale]] to track actual weight of the food that is eaten.
 * To feed/diet multiple cats and also prevent "cheating" by food stealing, combine with [[Meowton-cat-scale]] and [[Meowton-food-scale]].
 
+## [The food scale](Meowton-food-scale)
 
+* Can measure amount of eaten food in realtime.
+* Is precise enough to measure weight of individual food chunks.
+* Is build to measure small portions (up to 10g?), so should be used in combination with [[Meowton-food-dispenser]].
+* Can be used as standalone generic purpose precision scale.
 
 
 ##############
