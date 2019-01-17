@@ -70,15 +70,17 @@ All the modules below need [the electronics module](Meowton-electronics) offcour
 * Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
 
 
-[The RFID scanner](Meowton-rfid-scanner)
+## [The RFID scanner](Meowton-rfid-scanner)
 
 * Can be used to identify pets if their weight is similar.
 
-Still a work in progress: Reading a pet-rfid-chip while they are eating is a bit difficult but should be possible. If someone has tips, they are welcome. 
+Still a work in progress: Reading a pet-rfid-chip while they are eating is a bit difficult but should be possible. 
 
 This was the best reader i could find: https://www.aliexpress.com/item/134-2K-Long-distance-RFID-AGV-Animal-Tag-Reader-Module-TTL-Interface-ISO11784-85-FDX-B/32833759686.html?spm=a2g0s.9042311.0.0.27424c4dm3EOa9
 
-Its quite expensive and i still wasnt able to read the chip reliable during eating. Have to do some more reseach and test. There are other commercial products that use their own solution and coils.
+Its quite expensive and i still wasnt able to read the chip reliable during eating. Have to do some more reseach and testing. 
+
+There are other commercial products that use their own solution and coils. Maybe print and wind our own huge coil that the cat can step though? Or under the scale?
 
 Tips and help are welcome.
 
