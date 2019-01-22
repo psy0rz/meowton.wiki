@@ -75,10 +75,10 @@ Then you will end up with this:
 
 It's very important to adjust the plate-holders so the plate is loose on all sides. Slide them out a bit to accomplish this.
 
-If the plate push by the plateholder, it will make the measurement less accurate.
+If the plate pushes against the plate holders, it will make the measurement less accurate.
 
 [[https://cdn.thingiverse.com/renders/72/8a/88/e1/92/5184e6c4441534be9921cc2d520f3118_preview_featured.jpg]]
 
-
+My plate is 0.5cm too big, so it doesn't fit as nicely as you can see. 
 
 
