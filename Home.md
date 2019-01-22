@@ -14,9 +14,10 @@ The whole project is designed with modularity and flexibility in mind. It's perf
 
 Although I created this for cats, I hope someone will soon create a modified version for dogs or other situations. Ill try to update the wiki with links to interesting modified versions.
 
-**Check out the [live stream of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g) using the system**
 
 # How does it work?
+
+**Check out the [live stream of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g) using the system**
 
 The full system uses all the modules mentioned below and is the one i currently use to successfully diet one of my cats:
 
