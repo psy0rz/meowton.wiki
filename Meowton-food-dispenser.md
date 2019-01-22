@@ -91,7 +91,7 @@ Add the stator on top of the rotor:
 
 [[https://cdn.thingiverse.com/renders/74/9b/d0/2a/86/38a4b64b03c6fc2608ef523f65b37d98_preview_featured.jpg]]
 
-This part you be able to turn and twist in. The stator has 4 clips and the silo has four slides they fit in.
+This part you should be able to turn and twist in. The stator has 4 clips and the silo has four slides they fit in.
 
 Make sure it also aligns with the food-hole. 
 
