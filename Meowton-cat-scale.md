@@ -39,7 +39,9 @@ The HX711 converters are included in the link above.
 
 # Assembly
 
-Assembly should be quite easy, most stuff easy to click together:
+I designed this scale with in a way it requires no glue and tools.
+
+Assembly should be quite easy, most stuff is clicked together:
 
 [[https://cdn.thingiverse.com/renders/28/30/b7/6b/f0/a3ae48bfeb6861dae7a26b653fe212d6_preview_featured.jpg]]
 
