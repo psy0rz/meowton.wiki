@@ -27,7 +27,7 @@ Feel free to improve the design in Fusion 360 and share it: https://a360.co/2U9I
 
 ## Electronics
 
-You only need one continuous rotation servo, the MG995. 
+You only need one continuous rotation servo, the MG995. **Make sure its 360 degrees continuous rotation, and not a normal servo!**
 
 You can find it here:
  * https://www.aliexpress.com/item/2pcs-lot-Servo-360-Degree-Continuous-Rotation-Servo-MG995-Metal-Gear-Arduino-Servo-Digital-Servo-High/2049017834.html
