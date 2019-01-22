@@ -2,6 +2,8 @@
 
 **I'm currently creating this wiki. Keep an eye on it. :) I'm already using the complete system for many months now, so all the stuff below does already exist, but just needs to be uploaded and documented, and refined in some cases.**
 
+**(C)DatuX - For commercial use/support/development contact us at http://datux.nl/index.php/contact-info**
+
 # Introduction
 
 [[https://cdn.thingiverse.com/renders/46/2a/fd/84/41/26297a73e9c0a18b2d931fa420fa695f_preview_featured.jpg]]
