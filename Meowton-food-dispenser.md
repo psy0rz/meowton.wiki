@@ -78,3 +78,22 @@ When you're done it should look like this:
 [[https://cdn.thingiverse.com/renders/ef/07/41/dc/13/dea2220b05298b86e448daf00476fb25_preview_featured.jpg]]
 
 If it doenst fit, you probably didn't remove the enough of the brim?
+
+## 3. Add the rotor
+
+Currently there is one with 4 'blades'. I'm also experimenting with 8 blades to see if that improvers food consistency.
+
+[[https://cdn.thingiverse.com/renders/af/52/89/ac/98/2f53495da573a8da75e18204cf33dad3_preview_featured.jpg]]
+
+## 4. Add the stator
+
+Add the stator on top of the rotor:
+
+[[https://cdn.thingiverse.com/renders/74/9b/d0/2a/86/38a4b64b03c6fc2608ef523f65b37d98_preview_featured.jpg]]
+
+This part you be able to turn and twist in. The stator has 4 clips and the silo has four slides they fit in.
+
+Make sure it also aligns with the food-hole. 
+
+## 5. Optional: Add the food divider.
+
