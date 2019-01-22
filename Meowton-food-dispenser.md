@@ -47,7 +47,7 @@ This is an exploded view WITHOUT the silo (the gray part is low and allows a for
 
 In the next steps we will use the version WITH silo, since thats what most people will use.
 
-The guide below was made with version 99, I already made some adjustments and improvements.
+**The guide below was made with version 95, I already made some adjustments and improvements.**
 
 ## 1. Mount the servo onto the lower part.
 
@@ -96,4 +96,11 @@ This part you be able to turn and twist in. The stator has 4 clips and the silo 
 Make sure it also aligns with the food-hole. 
 
 ## 5. Optional: Add the food divider.
+
+You have to glue in this part. It's not critical, but it helps to prevent food buildup on the stator plate.
+
+[[https://cdn.thingiverse.com/renders/bb/f4/1e/7a/df/3185dec7bb76eb58ac809a5aedf9f782_preview_featured.jpg]]
+
+(Picture shows an older version that doesn't fit exactly.)
+
 
