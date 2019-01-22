@@ -12,6 +12,8 @@ You need a 30cm x 30cm base plate. It can be any material you like, as long as i
 
 I use 'Complate'. Almost the same as 'Trespa'. Its extremely durable material, but expensive and hard to saw. I bought one huge plate and had them saw it in 6 plates for me. (since i need more than one scale for testing)
 
+You can also use floor tiles, but it helps if the plate isn't too cold so the cat likes to sit on the plate. :)
+
 ## 3D printed parts
 
 You can find them here: https://www.thingiverse.com/thing:3356816
