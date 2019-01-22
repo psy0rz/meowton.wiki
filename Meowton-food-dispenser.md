@@ -103,4 +103,8 @@ You have to glue in this part. It's not critical, but it helps to prevent food b
 
 (Picture shows an older version that doesn't fit exactly.)
 
+## 6. Done
 
+Add the lid and you're done: 
+
+[[https://cdn.thingiverse.com/renders/e9/c6/e1/b0/19/f50bf421d2bb7d04e907704f2920a91d_preview_featured.jpg]]
