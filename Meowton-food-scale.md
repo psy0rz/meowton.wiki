@@ -39,6 +39,10 @@ I only have european measurements:
 * 4 x M3 Bolt, 15mm length
 * 2 x M3 Nut
 
+## Calibration weight.
+
+Look at the [[Meowton-setup]] page where to get this.
+
 # Assembly
 
 **The white part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly. This also means dont pull/push the scale too hard when its complete.**
