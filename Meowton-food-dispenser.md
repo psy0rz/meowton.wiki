@@ -2,6 +2,7 @@
 
 
 The food dispenser can dispense small amounts of food.
+
 [[https://cdn.thingiverse.com/renders/a9/18/9e/a3/d0/75ec2c85d9f971e1ca8440b03eab5ac7_preview_featured.jpg]]
 
 So far i only tested it with my specific brand of cat food, so i don't know how well it works with larger or smaller food. I tried to leave enough margin as possible so i hope its fine. 
@@ -46,6 +47,7 @@ This is an exploded view WITHOUT the silo (the gray part is low and allows a for
 
 In the next steps we will use the version WITH silo, since thats what most people will use.
 
+The guide below was made with version 99, I already made some adjustments and improvements.
 
 ## 1. Mount the servo onto the lower part.
 
@@ -71,3 +73,8 @@ Make sure it is properly aligned with the food-hole:
 
 [[https://cdn.thingiverse.com/renders/74/8a/18/00/a5/2b77a0736018fe9a45a634569b32c68d_preview_featured.jpg]]
 
+When you're done it should look like this: 
+
+[[https://cdn.thingiverse.com/renders/ef/07/41/dc/13/dea2220b05298b86e448daf00476fb25_preview_featured.jpg]]
+
+If it doenst fit, you probably didn't remove the enough of the brim?
