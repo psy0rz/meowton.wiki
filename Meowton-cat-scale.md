@@ -28,18 +28,40 @@ I've made the Fusion 360 design parametric, so you should be able to adjust it q
 
 ## Electronics
 
-The HX711 converts are included in the link above.
+The HX711 converters are included in the link above.
 
 
 # Assembly
 
-Assembly should be quite easy: Click everything together like this:
+Assembly should be quite easy, most stuff easy to click together:
 
 [[https://cdn.thingiverse.com/renders/28/30/b7/6b/f0/a3ae48bfeb6861dae7a26b653fe212d6_preview_featured.jpg]]
 
-Its no problem if you cant slide the bars all the way onto the middle part, as long as they are sturdy enough.
+## 1. Insert loadcell into bars
 
-(add pictures etC)
+**Handle the white part of the loadcells gently!**
 
-**WORK IN PROGRESS**
+Push the loadcell into the bar as shown below. Make sure you bend the cables the correct way first.
+
+[[https://cdn.thingiverse.com/renders/65/aa/e2/25/ff/54bfbc2a360c6ee2cd2d5877fa05089c_preview_featured.jpg]]
+
+The cables should go on the right, the arrow should point down.
+
+It should fit quite sturdy.
+
+## 2. Insert the cables in the cable guide.
+
+Use ducktape to make sure they stay in:
+
+[[https://cdn.thingiverse.com/renders/95/b9/4c/b0/4f/4e8d36ea186e1580ed8219098de61743_preview_featured.jpg]]
+
+## 3. Add the plate holders
+
+Repeat above steps for all four loadcells.
+
+Push on the plate holders. (They require some extra force to push on fully)
+
+Then you will end up with this:
+
+[[https://cdn.thingiverse.com/renders/85/47/db/13/e1/24c086ff318fa05fec3181f4bf3a6442_preview_featured.jpg]]
 
