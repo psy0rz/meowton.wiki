@@ -4,7 +4,7 @@ The cat scale will measure the cat with great precision.
 
 [[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
-**Do use the scale for weights that are too far above 5kg. If you step on the scale it will probably break all your loadcells instantly.** 
+**Do not use the scale for weights that are too far above 5kg. If you step on the scale it will probably break all your loadcells instantly!** 
 
 # Requirements
 
