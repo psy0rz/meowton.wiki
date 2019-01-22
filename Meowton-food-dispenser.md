@@ -20,6 +20,8 @@ Usually you would print the silo yourself.  (Its possible to use an existing tra
 
 If you use translucent PLA or PETG, you can also see the food. 
 
+This part was designed to be easy printable without supports.
+
 Feel free to improve the design in Fusion 360 and share it: https://a360.co/2U9I4nc
 
 ## Electronics
@@ -32,4 +34,21 @@ You can find it here:
 Its cheap, works well and is simple to use without any extra driver boards.
 
 
+# Assembly
 
+Assembly is pretty simple: Start at the bottom and work your way up. 
+
+This part was designed to be assembled with minimal effort and tools.
+
+This is an exploded view WITHOUT the silo (the gray part is low and allows a for another silo to be fitted): 
+
+[[https://cdn.thingiverse.com/renders/f1/1b/86/bc/30/b5fb12dff178f98da5a55e55d474c368_preview_featured.jpg]]
+
+In the next steps we will use the version WITH silo, since thats what most people will use.
+
+
+## 1. Mount the servo onto the lower part.
+
+Gently push the servo in. Use your other hand to slightly push the plastic bracket at the right side out of the way. **Do not bend them too much or they will break!**
+
+[[https://cdn.thingiverse.com/renders/19/6e/90/88/3e/73ebdb48b819857c4e5e9d894aa404dd_preview_featured.jpg]]
