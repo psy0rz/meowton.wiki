@@ -49,6 +49,25 @@ In the next steps we will use the version WITH silo, since thats what most peopl
 
 ## 1. Mount the servo onto the lower part.
 
-Gently push the servo in. Use your other hand to slightly push the plastic bracket at the right side out of the way. **Do not bend them too much or they will break!**
+Make sure the servo is oriented correctly and guide the cable through the bracket.
+
+Gently push the servo in. Use your other hand to slightly pull the plastic bracket at the right side out of the way. **Do not bend the brackets too much or they will break!**
 
 [[https://cdn.thingiverse.com/renders/19/6e/90/88/3e/73ebdb48b819857c4e5e9d894aa404dd_preview_featured.jpg]]
+
+If everything is fine it should look like this: 
+
+[[https://cdn.thingiverse.com/renders/9c/75/2b/f1/d6/4d69568384eb97ff0fe7c5f1457d6b4c_preview_featured.jpg]]
+
+## 2. Add the silo
+
+Now add the silo and make sure the hole will be aligned properly.
+
+You should be able to twist and turn it in, this is how it looks when you're just starting:
+
+[[https://cdn.thingiverse.com/renders/ae/46/92/93/62/1c5376e30f6e0a0a958b1302367dbc1b_preview_featured.jpg]]
+
+Make sure it is properly aligned with the food-hole:
+
+[[https://cdn.thingiverse.com/renders/74/8a/18/00/a5/2b77a0736018fe9a45a634569b32c68d_preview_featured.jpg]]
+
