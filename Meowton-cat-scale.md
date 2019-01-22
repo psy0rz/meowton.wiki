@@ -4,6 +4,8 @@ The cat scale will measure the cat with great precision.
 
 [[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
+**Do use the scale for weights that are too far above 5kg. If you step on the scale it will probably break all your loadcells instantly.** 
+
 # Requirements
 
 ## Base plate
@@ -38,6 +40,9 @@ I've made the Fusion 360 design parametric, so you should be able to adjust it q
 
 The HX711 converters are included in the link above.
 
+## Calibration weight.
+
+Look at the [[Meowton-setup]] page where to get this.
 
 # Assembly
 
