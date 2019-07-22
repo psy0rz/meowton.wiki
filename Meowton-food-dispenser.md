@@ -15,7 +15,9 @@ The size of the food i'm using:
 
 ## 3D printed parts
 
-You can find them here: https://www.thingiverse.com/thing:3362147
+You can find them at either of these sites:
+* https://www.thingiverse.com/thing:3362147
+* https://www.prusaprinters.org/prints/4558-meowton-pet-food-dispenser
 
 Usually you would print the silo yourself.  (Its possible to use an existing transparant jar, but it has to fit exactly. The jar I used is pretty obscure, i'll try to find something more common and standard and adjust the design.)
 
