@@ -18,7 +18,9 @@ You can also use floor tiles, but it helps if the plate isn't too cold so the ca
 
 ## 3D printed parts
 
-You can find them here: https://www.thingiverse.com/thing:3356816
+You can find them at either of these sites:
+* https://www.thingiverse.com/thing:3356816
+* https://www.prusaprinters.org/prints/4560-meowton-precision-cat-scale
 
 Its important that the long bars are printed in the correct Z-axis orientation. This ensures optimal strength for holding the loadcells in place. Tested with a 6Kg cat for a few months now ;)
 
