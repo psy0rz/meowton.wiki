@@ -7,7 +7,9 @@ This part will measure the food that the cat eats with great precision.
 
 ## 3D printed parts
 
-You can find them here: https://www.thingiverse.com/thing:3355640 and here: https://www.prusaprinters.org/prints/4561-meowton-precision-food-scale
+You can find them at either of these sites:
+* https://www.thingiverse.com/thing:3355640 
+* https://www.prusaprinters.org/prints/4561-meowton-precision-food-scale
 
 To protect the very sensitive loadcell, i've made small clearances. If there is too much weight applied, the scale should be limited by this, thus protecting the loadcell
 
