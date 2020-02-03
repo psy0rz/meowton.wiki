@@ -9,9 +9,9 @@ Meowton is controlled by a single ESP32 controller. Its recommend to use a versi
 
 ### Flashing Micropython
 
-First make use your ESP32 have flashed the correct Micropython version to your ESP32.
+First make sure your ESP32 has the correct Micropython version.
 
 Follow the instructions here: http://micropython.org/download#esp32
 
-Currently i'm using: esp32spiram-idf3-20191220-v1.12.bin
+Currently i'm using: _esp32spiram-idf3-20191220-v1.12.bin_
 
