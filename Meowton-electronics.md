@@ -2,6 +2,8 @@
 
 **work in progress**
 
+Preview of software: https://youtu.be/MHWvX9gfuJ0
+
 ## ESP32 microcontroller
 
 Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM.
