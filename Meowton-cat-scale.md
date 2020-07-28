@@ -63,7 +63,17 @@ Assembly should be quite easy:
 
 NOTE: The bars can be in any orientation you like, as long as the contact points with the are roughly somewhere in the corner.
 
-## 1. Insert loadcell into bars
+## 1. Start with the corners.
+ 
+Put the scale plate on the base plate as a guide for the corners.
+
+Make sure there is about 1mm room between the plate and each corner: 
+
+[[https://cdn.thingiverse.com/assets/f8/cf/c6/31/18/featured_preview_20200728_163749.resized.jpg]]
+
+Its very important that the plate moves freely and isn't jamming on any of the corners. 
+
+## 2. Insert loadcell into the bars and scalejoint parts.
 
 **Handle the white part of the loadcells gently!**
 
