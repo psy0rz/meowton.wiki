@@ -28,11 +28,7 @@ If anyone knows if this is a specific size or type, let me know. Other types are
 
 I made the fusion 360 quite parametric, so adjusting it for other loadcells should be easy. If you modify the Fusion 360 drawings to fit other types, please share them and let me know so i can update the wiki.
 
-## Electronics
-
-* A HX711 converter board, sources:
-  * https://www.aliexpress.com/w/wholesale-hx711.html
-  * https://www.sparkfun.com/products/13879
+Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
 ## Screws/bolts
 

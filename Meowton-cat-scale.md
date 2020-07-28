@@ -45,9 +45,7 @@ I dont know if there is some kind of size standard for these things, but at leas
 
 I've made the Fusion 360 design parametric, so you should be able to adjust it quite easy.
 
-## Electronics
-
-The HX711 converters are included in the link above.
+Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
 ## Calibration weight.
 
