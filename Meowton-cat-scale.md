@@ -83,7 +83,6 @@ Push the loadcell into the bar and scale-joint as shown below. Make sure you sli
 
 **Important: The arrow on the loadcell should point down and be in the part that contacts the scale. **
 
-
 ## 3. Screw the loadbars to the base plate
 
 Screw the loadbars to the base plate:
@@ -92,15 +91,16 @@ Screw the loadbars to the base plate:
 
 You can use any orientation you like, i made sure i had all the room for the electonics and stuff, since the cables where long enough.
 
+## 4. Add scale place and marvel. :) 
 
-## 4. Add base plate and adjust spacing
+Check if everything seems to fit nicely:
 
-It's very important to adjust the plate-holders so the plate is loose on all sides. Slide them out a bit to accomplish this.
+[[https://cdn.thingiverse.com/assets/ca/45/9d/4b/3a/featured_preview_20200728_163730.resized.jpg]]
 
-If the plate pushes against the plate-holders, it will make the measurement less accurate.
+Make sure the bottom of the loadcell doesnt touch the baseplate anywhere: 
 
-[[https://cdn.thingiverse.com/renders/72/8a/88/e1/92/5184e6c4441534be9921cc2d520f3118_preview_featured.jpg]]
+[[https://cdn.thingiverse.com/assets/57/15/c2/89/57/featured_preview_20200728_163721.resized.jpg]]
 
-Off course my own plate is 0.5cm too big, so it doesn't fit as nicely as you can see.  ;)
+(1mm should be enough room, it barely moves if a cat is on it)
 
 
