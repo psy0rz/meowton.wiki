@@ -103,4 +103,6 @@ Make sure the bottom of the loadcell doesnt touch the baseplate anywhere:
 
 (1mm should be enough room, it barely moves if a cat is on it)
 
+## 5. Let me know if you built it.
 
+If you built one, place let me know, or better yet upload a make to thingiverse, so i know my existing has any meaning. :)
