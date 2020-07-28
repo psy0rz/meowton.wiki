@@ -81,7 +81,7 @@ Push the loadcell into the bar and scale-joint as shown below. Make sure you sli
 
 [[https://cdn.thingiverse.com/assets/35/e1/d9/2a/e1/featured_preview_20200728_184928.resized.jpg]]
 
-**Important: The arrow on the loadcell should point down and be in the part that contacts the scale. **
+**Important: The arrow on the loadcell should point down and be in the part that contacts the scale.**
 
 ## 3. Screw the loadbars to the base plate
 
