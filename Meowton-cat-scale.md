@@ -8,23 +8,30 @@ The cat scale will measure the cat with great precision.
 
 # Requirements
 
-## Base plate
+## Scale plate
 
-You need a 30cm x 30cm base plate. It can be any material you like, as long as its flat and stiff enough.
+You need a 30cm x 30cm plate for the cat to sit on. It can be any material you like, as long as its flat and stiff enough.
+
+You can make it bigger as well, the position of the loadcells is flexible.
 
 I use 'Complate'. Almost the same as 'Trespa'. Its extremely durable material, but expensive and hard to saw. I bought one huge plate and had them saw it in 6 plates for me. (since i need more than one scale for testing)
 
 You can also use floor tiles, but it helps if the plate isn't too cold so the cat likes to sit on the plate. :)
 
+## Base plate
+
+You need a wooden plate to screw all the 3d printed parts onto. The plate is also needed for weight so it doesnt slip around when the cat jumps off. 
+
+I dont know the size, but make sure you leave room for the feeder as well.
+
 ## 3D printed parts
 
-You can find them at either of these sites:
+You can find them here:
 * https://www.thingiverse.com/thing:3356816
-* https://www.prusaprinters.org/prints/4560-meowton-precision-cat-scale
 
 Its important that the long bars are printed in the correct Z-axis orientation. This ensures optimal strength for holding the loadcells in place. Tested with a 6Kg cat for a few months now ;)
 
-Feel free to improve the design and share it: https://a360.co/2Q0J5f6
+Feel free to improve the design and share it: https://a360.co/2X3BrGU
 
 ## Loadcell 
 
@@ -48,11 +55,13 @@ Look at the [[Meowton-setup]] page where to get this.
 
 # Assembly
 
-I designed this scale with in a way it requires no glue and tools.
+I designed this scale with in a way it requires no glue and only screws and wooden base plate.
 
-Assembly should be quite easy, most stuff is clicked together:
+Assembly should be quite easy:
 
-[[https://cdn.thingiverse.com/renders/28/30/b7/6b/f0/a3ae48bfeb6861dae7a26b653fe212d6_preview_featured.jpg]]
+[[https://cdn.thingiverse.com/assets/6c/e1/2c/19/cf/large_display_scale_3_v39.resized.png]]
+
+NOTE: The bars can be in any orientation you like, as long as the contact points with the are roughly somewhere in the corner.
 
 ## 1. Insert loadcell into bars
 
