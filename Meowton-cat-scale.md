@@ -84,15 +84,14 @@ Push the loadcell into the bar and scale-joint as shown below. Make sure you sli
 **Important: The arrow on the loadcell should point down and be in the part that contacts the scale. **
 
 
-## 3. Add the plate holders
+## 3. Screw the loadbars to the base plate
 
-Repeat above steps for all four loadcells.
+Screw the loadbars to the base plate:
 
-Push on the plate holders. (They require some extra force to push on fully)
+[[https://cdn.thingiverse.com/assets/c1/c8/e2/16/45/featured_preview_20200728_163820.resized.jpg]]
 
-Then you will end up with this:
+You can use any orientation you like, i made sure i had all the room for the electonics and stuff, since the cables where long enough.
 
-[[https://cdn.thingiverse.com/renders/85/47/db/13/e1/24c086ff318fa05fec3181f4bf3a6442_preview_featured.jpg]]
 
 ## 4. Add base plate and adjust spacing
 
