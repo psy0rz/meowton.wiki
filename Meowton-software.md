@@ -17,3 +17,4 @@ Follow the instructions here: http://micropython.org/download#esp32
 
 Currently i'm using: _esp32spiram-idf3-20191220-v1.12.bin_
 
+**... sorry work in progress (the software works, but the install/setup is missing, will try to add this to the wiki soon**
