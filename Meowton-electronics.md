@@ -45,7 +45,7 @@ Connect the power to all the parts:
 * Make a 3v3 rail and connect the VCC of the HX711's to it.
 * Make a 5v (USB) rail and connect the servo + to it.
 
-**Only connect the servo to 5v, otherwise you will damage your ESP32**
+**Connect nothing, except the servo to 5v. The IO-ports of the ESP32 will damage if you put 5v on them.**
 
 ## Connecting the signal pins
 
