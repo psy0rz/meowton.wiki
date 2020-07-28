@@ -45,6 +45,8 @@ Connect the power to all the parts:
 * Make a 3v3 rail and connect the VCC of the HX711's to it.
 * Make a 5v (USB) rail and connect the servo + to it.
 
+**Only connect the servo to 5v, otherwise you will damage your ESP32**
+
 ## Connecting the signal pins
 
 Now all that is left is to connect the signal pins to IO pins on the ESP32.
@@ -56,6 +58,11 @@ I made a screenshot of the pinconfig I use:
 ![](img/Selection_038.png)
 
 Note that for a HX711 the order of the SCK and DT pins doesnt matter, the software detects them automaticly.
+
+
+## Power it up
+
+If nothing smokes, continue with the [Software part](Meowton-software). :)
 
 
 
