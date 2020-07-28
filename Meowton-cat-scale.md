@@ -67,19 +67,12 @@ NOTE: The bars can be in any orientation you like, as long as the contact points
 
 **Handle the white part of the loadcells gently!**
 
-Push the loadcell into the bar as shown below. Make sure you bend the cables the correct way first.
+Push the loadcell into the bar and scale-joint as shown below. Make sure you slide the cable through the hole first:
 
-[[https://cdn.thingiverse.com/renders/65/aa/e2/25/ff/54bfbc2a360c6ee2cd2d5877fa05089c_preview_featured.jpg]]
+[[https://cdn.thingiverse.com/assets/35/e1/d9/2a/e1/featured_preview_20200728_184928.resized.jpg]]
 
-The cables should go on the right, the arrow should point down.
+**Important: The arrow on the loadcell should point down and be in the part that contacts the scale. **
 
-It should fit quite sturdy.
-
-## 2. Insert the cables in the cable guide.
-
-Use ducktape to make sure they stay in:
-
-[[https://cdn.thingiverse.com/renders/95/b9/4c/b0/4f/4e8d36ea186e1580ed8219098de61743_preview_featured.jpg]]
 
 ## 3. Add the plate holders
 
