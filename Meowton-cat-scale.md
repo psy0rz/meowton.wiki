@@ -89,7 +89,7 @@ Screw the loadbars to the base plate:
 
 You can use any orientation you like, i made sure i had all the room for the electonics and stuff, since the cables where long enough.
 
-## 4. Add scale place and marvel. :) 
+## 4. Add scale plate and marvel. :) 
 
 Check if everything seems to fit nicely:
 
