@@ -1,11 +1,11 @@
 # Meowton Electronics 
 
-Note: First do a few steps of the [Software part](Meowton-software.md). This way you're sure the ESP32 works. For example: If you're using the wrong pins it wont boot.
+Note: First do a few steps of the [Software part](Meowton-software). This way you're sure the ESP32 works. For example: If you're using the wrong pins it wont boot.
 
 ## Requirements
 
 * ESP32 microcontroller: Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM.
-* Servo motor, see [Food dispenser](Meowton-food-dispenser.md)
+* Servo motor, see [Food dispenser](Meowton-food-dispenser)
 * HX711 converter for each loadcell:
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
