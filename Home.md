@@ -38,7 +38,7 @@ These are the modules:
 * [The food dispenser](Meowton-food-dispenser) to automatically dispense food according to your pets diet.
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating.
 * [The electronics](Meowton-electronics) to control everything and show stuff on a display.
-* [The software](Meowton-Meowton-software) has a nice webinterface to view the status and configure stuff. 
+* [The software](Meowton-software) has a nice webinterface to view the status and configure stuff. 
 * [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast.
 * [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
 
