@@ -61,7 +61,7 @@ Bolt and screw the loadcell to the green and red parts. One side of the loadcell
 
 ### Alignment
 
-Its important that the RED part in the above drawing can move freely and doesnt toch the other parts.
+Its important that the RED part in the above drawing can move freely and doesnt touch the other parts.
 
 Here is a sliced version so you can see whats going on inside:
 
