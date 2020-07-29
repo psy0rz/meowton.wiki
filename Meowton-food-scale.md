@@ -5,9 +5,22 @@ This part will measure the food that the cat eats with great precision.
 
 ![](img/foodscale%204%20v19%20completed%20crop.png)
 
-# Requirements 
+## Updates
 
-## 3D printed parts
+### Version 4
+
+After using version 2 for a while, i noticed i had to "do stuff" once a week to fix it. This is solved in version 4:
+
+* Easier to assemble
+* Easier to clean
+* Better protection against too much pressure.
+* Better protection against food crumbs jamming up.
+
+I've been using it for months without needing manual interference.
+
+## Requirements
+
+### 3D printed parts
 
 You can find them at either of these sites:
 * https://www.thingiverse.com/thing:3355640 
@@ -18,7 +31,7 @@ Because of this its important to ensure this part is printed smooth and precise.
 
 Feel free to improve the design and share it: https://a360.co/2X7kwmL
 
-## Load cell
+### Load cell
 
 The most critical part is a 100g loadcell of a specific size.
 
@@ -30,11 +43,11 @@ If anyone knows if this is a specific size or type, let me know. Other types are
 
 I made the fusion 360 quite parametric, so adjusting it for other loadcells should be easy. If you modify the Fusion 360 drawings to fit other types, please share them and let me know so i can update the wiki.
 
-## Base plate
+### Base plate
 
 The bowl needs to be bolted down to something, see [Cat scale](Meowton-cat-scale)
 
-## Screws/bolts
+### Screws/bolts
 
 I only have european measurements:
 
@@ -45,21 +58,21 @@ I only have european measurements:
 
 Look at the [[Meowton-setup]] page where to get this.
 
-# Assembly
+## Assembly
 
 **The white part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly. This also means dont pull/push the scale too hard when its complete.**
 
-## Overview
+### Overview
 
 ![](img/foodscale%204%20v19.resized.png)
 
-## Load cell
+### Load cell
 
 Make sure the loadcell is connected such that the ARROW points down and is connected to the moving RED part.
 
 Bolt and screw the loadcell to the green and red parts. One side of the loadcell has threads, the other side needs the nuts.
 
-### Alignment
+#### Alignment
 
 Its important that the RED part in the above drawing can move freely and doesnt touch the other parts.
 
@@ -75,13 +88,13 @@ As you can see the stuff thats connected to the topside of the loadcell is suppo
 
 When assembly is done make sure the cables go through the hole, and screw the green part to the base plate.
 
-## Bowl
+### Bowl
 
 The bowl (white) should fit loosely into the red part. This is to allow easy maintenance and cleaning.
 
 Its important its loose! If its too tight you will damage the loadcell when removing it.
 
-## Rim
+### Rim
 
 The blue protection rim is to prevent food from falling in and jamming up the red part.
 
