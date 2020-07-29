@@ -1,7 +1,9 @@
 # Description
 
 This part will measure the food that the cat eats with great precision.
-![](https://cdn.thingiverse.com/renders/cb/de/8c/d7/08/9a15b003d0758f80b5d012bab71e1df4_preview_featured.jpg) 
+![](img/20200729_100508.jpg) 
+
+![](img/foodscale%204%20v19%20completed%20crop.png)
 
 # Requirements 
 
@@ -9,15 +11,15 @@ This part will measure the food that the cat eats with great precision.
 
 You can find them at either of these sites:
 * https://www.thingiverse.com/thing:3355640 
-* https://www.prusaprinters.org/prints/4561-meowton-precision-food-scale
 
-To protect the very sensitive loadcell, i've made small clearances. If there is too much weight applied, the scale should be limited by this, thus protecting the loadcell
+To protect the very sensitive loadcell, i've made small clearances. If there is too much weight applied, the scale should be limited by this, thus protecting the loadcell.
 
-Because of this its important to ensure this part is printed smooth and precise. Its also imporant you print the parts with the orientation in the STL file. This ensures that the critical parts are printed on top.
+Because of this its important to ensure this part is printed smooth and precise. 
 
-Feel free to improve the design and share it: https://a360.co/2DaCX0t
+Feel free to improve the design and share it: https://a360.co/2X7kwmL
 
-## Load cell 
+## Load cell
+
 The most critical part is a 100g loadcell of a specific size.
 
 Since the 3D parts are drawn to exactly fit this one, you'll need the same one I used.
@@ -28,7 +30,9 @@ If anyone knows if this is a specific size or type, let me know. Other types are
 
 I made the fusion 360 quite parametric, so adjusting it for other loadcells should be easy. If you modify the Fusion 360 drawings to fit other types, please share them and let me know so i can update the wiki.
 
-Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
+## Base plate
+
+The bowl needs to be bolted down to something, see [Cat scale](Meowton-cat-scale)
 
 ## Screws/bolts
 
@@ -45,35 +49,45 @@ Look at the [[Meowton-setup]] page where to get this.
 
 **The white part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly. This also means dont pull/push the scale too hard when its complete.**
 
-We're using a 100g loadcell for the greatest precision, but this also means you shouldn't apply much more force than this on it. (300g max or something? someone knows what the general rule of thumb is?)
+## Overview
 
-[[https://cdn.thingiverse.com/renders/23/39/11/fc/63/f3c7595480143d110386802e3cba4ac0_preview_featured.jpg]]
+![](img/foodscale%204%20v19.resized.png)
 
-## 1. Bolt loadcell to middle part
+## Load cell
 
-Start with the middle part, make sure the arrow points the correct way. Use the 2 bolts to screw it in place:
+Make sure the loadcell is connected such that the ARROW points down and is connected to the moving RED part.
 
-[[https://cdn.thingiverse.com/renders/65/3e/9d/18/10/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+Bolt and screw the loadcell to the green and red parts. One side of the loadcell has threads, the other side needs the nuts.
+
+### Alignment
+
+Its important that the RED part in the above drawing can move freely and doesnt toch the other parts.
+
+Here is a sliced version so you can see whats going on inside:
+
+![](img/foodscale%204.19%20analyse.png)
 
 
-## 2. Bolt loadcell to bottom part
+As you can see the stuff thats connected to the topside of the loadcell is supposed to "float" and not touch anything.
 
-Fit the wires nicely through the slit and bolt on the bottom part:
-[[https://cdn.thingiverse.com/renders/23/8c/0c/9f/68/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
 
-## 3. Alignment check
+## Bolt it down
 
-Make sure both parts are properly aligned and aren't touching each other: 
-[[https://cdn.thingiverse.com/renders/f6/72/d1/cd/8a/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+When assembly is done make sure the cables go through the hole, and screw the green part to the base plate.
 
-If they do, unscrew/screw the bolts a bit or wiggle a bit. 
+## Bowl
 
-**Dont apply too much force! This is only a 100g loadcell, if you apply too much force it will stretch the resistorwires too much and break.**
+The bowl (white) should fit loosely into the red part. This is to allow easy maintenance and cleaning.
 
-## 4. Snap in removable top part
+Its important its loose! If its too tight you will damage the loadcell when removing it.
 
-Make sure to cut away enough of the brim so it fits. Also hold the middle part while pressing it in, to protect the loadcell:
-[[https://cdn.thingiverse.com/renders/5a/70/2e/e3/89/d2b5ca33bd970f64a6301fa75ae2eb22_preview_featured.jpg]]
+## Rim
 
-The part is removable so you can replace it when it gets old/dirty.
+The blue protection rim is to prevent food from falling in and jamming up the red part.
+
+Its fitted pretty loosely, so i might redesign it to snap into it better.
+
+## Victory!
+
+You can now continue with the [Electronics](Meowton-electronics)
 
