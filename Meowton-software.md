@@ -1,7 +1,5 @@
 # Meowton software 
 
-**work in progress**
-
 Preview of software: https://youtu.be/MHWvX9gfuJ0
 
 ## ESP32 microcontroller
@@ -46,6 +44,7 @@ The errors are normal, since the hardware isn't configured yet.
 It should connect to your wifi and it should tell you where to reach the webinterface.
 
 
+**work in progress..rest of instruction will follow soon**
 
 
 ## Troubleshooting
