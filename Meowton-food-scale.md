@@ -16,7 +16,7 @@ After using version 2 for a while, i noticed i had to "do stuff" once a week to 
 * Better protection against too much pressure.
 * Better protection against food crumbs jamming up.
 
-I've been using it for months without needing manual interference.
+I've been using it for months without needing manual intervention.
 
 ## Requirements
 
