@@ -21,7 +21,7 @@ Currently i'm using: _esp32spiram-idf3-20191220-v1.12.bin_
 Notes: 
 
 * I use `vscode` with the `pymakr` extension to upload the files to the ESP32.
-* Make sure you open and upload the `micropython` directory, and not the whole repository.
+* Make sure you open and the `micropython` directory, and not the whole repository.
 
 First copy `config.py.example` to `config.py` and edit it.
 
@@ -44,7 +44,7 @@ The errors are normal, since the hardware isn't configured yet.
 It should connect to your wifi and it should tell you where to reach the webinterface.
 
 
-**work in progress..rest of instruction will follow soon**
+**work in progress..rest of instructions will follow soon**
 
 
 ## Troubleshooting
