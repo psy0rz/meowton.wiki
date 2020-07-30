@@ -111,6 +111,8 @@ Make sure it also aligns with the food-hole.
 
 ## 5. Optional: Add the food divider.
 
+**Note: Its useless, dont add it unless you scale the whole device up. :)**
+
 You have to glue in this part. It's not critical, but it helps to prevent food buildup on the stator plate.
 
 [[https://cdn.thingiverse.com/renders/bb/f4/1e/7a/df/3185dec7bb76eb58ac809a5aedf9f782_preview_featured.jpg]]
