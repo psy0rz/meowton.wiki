@@ -11,6 +11,18 @@ The size of the food i'm using:
 
 [[https://cdn.thingiverse.com/renders/b2/c2/36/04/bb/91b4d08028e6603ac1419279fe830ba9_preview_featured.jpg]]
 
+
+Differences compared to most other printable dispensers out there:
+* Easy to print
+* Easy to assemble
+* Only one simple servo needed
+* Does not jam or crush food
+* Does not make loud scary noises.
+* Reliable
+* Hard to cheat with by cat. (needs more testing, but works for my cats :P )
+
+This part actually took the most time to develop, test and refine. There where many redesigns.
+
 # Requirements 
 
 ## 3D printed parts
