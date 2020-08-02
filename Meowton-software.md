@@ -31,6 +31,12 @@ Currently i'm using: _esp32spiram-idf3-20191220-v1.12.bin_
 
 Sometimes an ESP comes with micropython already installed, but i recommend reflashing it to the latest stable version.
 
+## Getting meowton
+
+You can either choose to clone the master or get a release. 
+
+I just released 1.0, so for now its the same as master. But i might make some huge changes in master for the next big release at any moment offcourse.
+
 ## Uploading meowton to your ESP32
 
 Notes: 
