@@ -1,7 +1,5 @@
 ![logo](https://raw.githubusercontent.com/psy0rz/meowton/master/logo/normal.png)
 
-**(C)DatuX - For commercial use/support/development contact us at http://datux.nl/index.php/contact-info**
-
 # Introduction
 
 [[https://cdn.thingiverse.com/renders/46/2a/fd/84/41/26297a73e9c0a18b2d931fa420fa695f_preview_featured.jpg]]
