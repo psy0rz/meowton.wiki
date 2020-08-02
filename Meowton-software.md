@@ -168,7 +168,7 @@ Its good to have the servo retract just a little bit to further prevent jams, al
 * `Feed time`: The amount of time to keep the servo running, after ramping up. I use around 100mS, since the ramp-up time is already pretty long.
 * `Retract time`: Run the motor in reverse for this long after feeding. If its 0 it wont reverse at all. If its bigger than 0, dont forget to take into account the ramp up/down time as well!
 
-After you're fairly confident it seems to run well, add food and try to see if the portions are the right size. The bottom of the bowl covered in food is the right amound.
+After you're fairly confident it seems to run well, add food and try to see if the portions are the right size. The bottom of the bowl covered in food is the right amount.
 
 Trial and error a few times so you get it right for your food and situation.
 
