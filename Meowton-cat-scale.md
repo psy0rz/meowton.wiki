@@ -62,9 +62,6 @@ I've made the Fusion 360 design parametric, so you should be able to adjust it q
 
 Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
-### Calibration weight.
-
-Look at the [[Meowton-setup]] page where to get this.
 
 ## Assembly
 

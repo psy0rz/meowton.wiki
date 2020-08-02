@@ -15,8 +15,6 @@ Although I created this for cats, I hope someone will soon create a modified ver
 
 **Check out the [live stream of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g) using the system**
 
-Preview of the new mobile webinterface: https://youtu.be/MHWvX9gfuJ0
-
 The full system uses all the modules mentioned below and is the one i currently use to successfully diet one of my cats:
 
 * Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
