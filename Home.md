@@ -92,7 +92,7 @@ Below we will describe all the modules.
 * Hardware configuration and calibration can be done via the interface.
 * You need to complete the previous modules.
 
-[Install and config instructions](Meowton-software.md)
+[Install and config instructions](Meowton-software)
 
 ## The database
 
