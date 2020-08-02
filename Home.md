@@ -33,7 +33,7 @@ These are the modules:
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating. [REQUIRED]
 * [The electronics](Meowton-electronics) to control everything and show stuff on a display. [REQUIRED]
 * [The software](Meowton-software) has a nice webinterface to view the status and configure stuff. [REQUIRED] 
-* [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast. [OPTIONAL]
+* [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast. [OPTIONAL] 
 * [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
 
 Below we will describe all the modules.
@@ -45,7 +45,7 @@ Below we will describe all the modules.
 * Weighs your pets while they are eating.
 * Works with multiple pets, but weights need to be in different ranges. (e.g. never cross each other.)
 * Great to monitor diets and health.
-* Optionally use [[Meowton-database]] to track progress.
+* Optionally use [The database](Meowton-database) to track progress.
 * Can be used as a general purpose precision scale for other projects (max 20kg?)
 
 [Build instructions.](Meowton-cat-scale)
@@ -82,6 +82,17 @@ Below we will describe all the modules.
 * Currently using a breadboard, but ill try to make a nice PCB in the future.
 
 [Build instructions.](Meowton-electronics) 
+
+## The software
+
+![](img/app/Selection_037.png)
+
+* The heart of the operation.
+* Has a nice web interface.
+* Hardware configuration and calibration can be done via the interface.
+* You need to complete the previous modules.
+
+[Install and config instructions](Meowton-software.md)
 
 ## The database
 
