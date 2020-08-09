@@ -116,3 +116,9 @@ Make sure the bottom of the loadcell doesnt touch the baseplate anywhere:
 ### 5. Let me know if you built it.
 
 If you built one, place let me know, or better yet upload a make to thingiverse, so i know my existing has any meaning. :)
+
+## Potential issues/improvements
+
+These are some problems i can think of, that didn't happen to me yet, but can be an issue for other people.
+
+* A determined cat might be able to get UNDER the scale by pushing it up. Perhaps we should develop some snap-on caps on the corners that prevent this.

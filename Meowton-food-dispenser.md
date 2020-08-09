@@ -124,3 +124,11 @@ You have to glue in this part. It's not critical, but it helps to prevent food b
 Add the lid and you're done: 
 
 [[https://cdn.thingiverse.com/renders/e9/c6/e1/b0/19/f50bf421d2bb7d04e907704f2920a91d_preview_featured.jpg]]
+
+## Potential issues/improvements
+
+These are some problems i can think of, some didn't happen to me yet, but can be an issue for other people.
+
+* A determined cat can easily remove the lid, mine didn't yet, but we should add some kind of bajonet fitting for that.
+* If the cat hugs the silo, it will kind of move and dispense a few food pellets. I solved it by glueing the silo, but now i cant reach the motor anymore. (superglue works very well) The silo should fit more tightly and/or have some kind of bajonet system.
+* Can a get put is paw deep enough in the food slope? I dont think so but mine never even tried.

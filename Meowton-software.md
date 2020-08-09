@@ -134,12 +134,19 @@ Make sure the scale-joints are flat enough so you can put that weight on. (or re
 
 ### Testing
 
-* Test the individual cells with different weights:
-  * The status screen should show the correct weight on each cell.
-* Add the scale plate:
-  * Tarre the scale via the calibration menu.
-  * Move weights around on the plate, and see if the weight is displayed accurate enough on all corners and in the middle.
-  * If there is to big a difference on various positions, the scale might jam, or the electronics/wires are touching the plate.
+Its imporant to test the cat scale a few times. I've had some incorrect calibrations with gave me incorrect results, due to one loadcell being calibrated in the wrong way. This will show too much different between your cats weight on different days.
+
+With or without the plate, the scale should be able to measure the 200g calibration weight with a +/- 2g variation.
+
+If the variation is like +/- 10g, there might be something wrong.
+
+Tips:
+
+* Try without the plate and test the cell individually.
+* Add the scale plate and move the weight to all corners and in the middle. The result should be accurate each time. (+/- 2g)
+* If you're sure the individual calibration is ok, the scale plate might be jamming/rubbing a bit. Try shifting it to the middle so it doesnt touch any of the corners.
+
+In practice a bit of rubbing is no problem, since a cat is much heavier than 200g. It shouldnt actuall jam tough.
 
 ## Calibrating the servo
 

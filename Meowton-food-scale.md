@@ -96,7 +96,12 @@ The blue protection rim is to prevent food from falling in and jamming up the re
 
 Its fitted pretty loosely, so i might redesign it to snap into it better.
 
-## Victory!
+### Victory!
 
-You can now continue with the [Electronics](Meowton-electronics)
+\o/
 
+## Potential issues/improvements
+
+These are some problems i can think of, that didn't happen to me yet, but can be an issue for other people.
+
+* The rim is loose, a cat that is scratching the bowl might remove it and the bowl. We should create a better locking/snapping system for that. When the bowl is removed and it keeps scratching it might even damage the loadcell.
