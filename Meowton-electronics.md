@@ -4,13 +4,15 @@ Note: First do a few steps of the [Software part](Meowton-software). This way yo
 
 ## Requirements
 
-* ESP32 microcontroller: Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM.
+* ESP32 microcontroller: Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM. 
 * Servo motor, see [Food dispenser](Meowton-food-dispenser)
 * HX711 converter for each loadcell:
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
-* Breadboard to fit all the electronics on.
+* Breadboard to fit all the electronics on, with jumper cables etc.
 * You can also connect a LCD2004 board to it, but thats currently disabled in the software.
+
+**NOTE:** Links to stores and more info can be found at the various build-instruction pages on this wiki.
 
 ## Overview
 
