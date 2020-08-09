@@ -147,7 +147,7 @@ Tips:
 * If you're sure the individual calibration is ok, the scale plate might be jamming/rubbing a bit. Try shifting it to the middle so it doesnt touch any of the corners.
 * Also test with a huge weight of a few KG, and THEN add the 200g weight, to see if it still correct. Usually the cells aren't perfectly linair, so it will probably show a incorrect. This isn't a huge problem, as long as its still the same value on all corners. We want precision, not accuracy: We want to precisely measure the CHANGE in weight and don't care as much about the accurate weight.
 
-In practice a bit of rubbing is no problem, since a cat is much heavier than 200g. It shouldnt actuall jam tough.
+In practice a bit of rubbing is no problem, since a cat is much heavier than 200g. It shouldn't actually jam tough.
 
 ## Calibrating the servo
 
