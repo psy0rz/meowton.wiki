@@ -18,7 +18,11 @@ You can follow the first few steps of this tutorial without connecting the extra
 
 ## ESP32 microcontroller
 
-Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM.
+Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM although currently we seem to have ~40kb memory left in the normal ESP.
+
+However its possible we add some features that take up more memory in the future.
+
+I use the Lolin D32 pro usually: https://www.aliexpress.com/item/32883116057.html?spm=a2g0s.9042311.0.0.27424c4dcXoHtP
 
 
 ## Flashing Micropython
