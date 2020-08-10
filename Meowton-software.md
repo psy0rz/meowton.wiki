@@ -95,7 +95,7 @@ This way you can also test the scale with different weights after calibrating.
 
 ### Yolo?
 
-I also use a 1.5L bottle of water that I weighed at the supermarket. Those scales are super accurate and precise: I weighed it at 2 scales and the measured the same +/-1g! Very impressive.
+I also use a 1.5L bottle of water that I weighed at the supermarket. Those scales are super accurate and precise: I weighed it at 2 scales and they measured the same +/-1g! Very impressive.
 
 ![](img/IMG_20200810_191434_305.resized.jpg)
 
