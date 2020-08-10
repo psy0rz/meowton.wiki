@@ -95,6 +95,10 @@ This way you can also test the scale with different weights after calibrating.
 
 ### Yolo?
 
+I also use a 1.5L bottle of water that I weighed at the supermarket. Those scales are super accurate and precise: I weighed it at 2 scales and the measured the same +/-1g! Very impressive.
+
+![](img/IMG_20200810_191434_305.resized.jpg)
+
 Otherwise you can always YOLO it and use sugarcubes as calibration weights or something else you know the approximate weight of.
 
 Eventually everything will be relative: The correct amount of food is trial and error anyway, so its just a number you change. Just make sure you calibrate it with the same calibration weight every time.
