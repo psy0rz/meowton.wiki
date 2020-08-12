@@ -182,7 +182,10 @@ The goal is to have it feed a decent amount every time, not overflowing the bowl
 
 The amount and variation between individual portions doesn't matter that much: The system will measure how much the cats actually eat anyway.
 
-Its good to have the servo retract just a little bit to further prevent jams, although this isnt always needed it seems.
+**Do not let the servo retract too much! It will break things!**
+
+Its good to have the servo retract just a little bit to further prevent jams, although this isnt always needed it seems. Try to leave it off if possible.
+
 
 #### Meaning of the parameters:
 

@@ -129,6 +129,6 @@ Add the lid and you're done:
 
 These are some problems i can think of, some didn't happen to me yet, but can be an issue for other people.
 
-* A determined cat can easily remove the lid, mine didn't yet, but we should add some kind of bajonet fitting for that.
+* A determined cat can easily remove the lid, mine didn't yet, but we should add some kind of bajonet fitting for that. Update: I changed the lid, its in the fusion link, now it fits much tighter.
 * If the cat hugs the silo, it will kind of move and dispense a few food pellets. I solved it by glueing the silo, but now i cant reach the motor anymore. (superglue works very well) The silo should fit more tightly and/or have some kind of bajonet system.
 * Can a get put is paw deep enough in the food slope? I dont think so but mine never even tried.
