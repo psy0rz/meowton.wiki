@@ -39,7 +39,6 @@ These are the modules:
 Below we will describe all the modules.
 
 ## The cat scale
-
 [[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
 * Weighs your pets while they are eating.
@@ -63,7 +62,7 @@ Below we will describe all the modules.
 
 ## The food scale
 
-[[https://cdn.thingiverse.com/renders/cb/de/8c/d7/08/9a15b003d0758f80b5d012bab71e1df4_preview_featured.jpg]]
+![](img/foodscale%204%20v19%20completed%20crop.png)
 
 * Can measure amount of eaten food in realtime.
 * Is precise enough to measure weight of individual food chunks.
