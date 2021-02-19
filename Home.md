@@ -1,5 +1,13 @@
 ![logo](https://raw.githubusercontent.com/psy0rz/meowton/master/logo/normal.png)
 
+# TLDR
+
+ * Diet and weigh your cat
+ * Cheap
+ * Easy to print
+ * Easy to assemble
+ * Easy to configure
+
 # Introduction
 
 [[https://cdn.thingiverse.com/renders/46/2a/fd/84/41/26297a73e9c0a18b2d931fa420fa695f_preview_featured.jpg]]
@@ -9,7 +17,6 @@ The Meowton project was designed to measure the weight of your pets and automati
 The whole project is designed with modularity and flexibility in mind. It's perfectly possible to only use parts of this project and modify things for your situation.
 
 Although I created this for cats, I hope someone will soon create a modified version for dogs or other situations. Ill try to update the wiki with links to interesting modified versions.
-
 
 # How does it work?
 
