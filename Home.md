@@ -20,7 +20,7 @@ Although I created this for cats, I hope someone will soon create a modified ver
 
 # How does it work?
 
-**Check out the [live stream of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g) using the system**
+**Check out the [youtube channel of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g/featured) to see how it works** (its updated daily)
 
 The full system uses all the modules mentioned below and is the one i currently use to successfully diet one of my cats:
 
