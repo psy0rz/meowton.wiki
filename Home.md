@@ -24,7 +24,8 @@ Although I created this for cats, I hope someone will soon create a modified ver
 
 The full system uses all the modules mentioned below and is the one i currently use to successfully diet one of my cats:
 
-* Each cat has a certain food quota per day. The quota is increase every minute, and decreased whenever the cat is eating. This spreads the food over the day as much as possible, and still allows your cat to choose when he wants to eat.
+* Each cat has a certain food quota per day. The quota is increased when its feeding time, and decreased whenever the cat is eating. 
+* We try to get the cat used to a schedule (default 4 times a day), but if the cat has quota left it can eat whenever it desires.
 * The scale will identify the cat by its weight. (No RFID support yet, so the weights of the cats should be in different ranges)
 * As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
 * The food scale measures exactly how much your cat eats and updates the quota.
