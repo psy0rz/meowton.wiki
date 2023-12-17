@@ -39,26 +39,26 @@ Sometimes an ESP comes with micropython already installed, but i recommend refla
 
 You can either choose to clone the master or get a release. 
 
-I just released 1.0, so for now its the same as master. But i might make some huge changes in master for the next big release at any moment offcourse.
+I just released 1.0, so for now its the same as master. But i might make some huge changes in master for the next big release at any moment of course.
 
-## Uploading meowton to your ESP32
-
+### Configuring
 
 First copy `config.py.example` to `config.py` and edit it.
 
 Its important you enter your WIFI-settings. The other settings are not important right now.
 
+## Uploading meowton to your ESP32
 
-NOTE: it seems the vscode pymakr plugin is horrible broken and stays that way. For now i use `rshell` to upload.
+** it seems the vscode pymakr plugin is horrible broken and stays that way. For now i use `rshell` to upload.**
 
-Now press the upload button in the bar to actually upload the files. You'll see something like this:
-
-![](img/first%20upload.png)
-
+After installing rshell via python pip, you can use something like:
+```
+rshell -p /dev/ttyUSB0  rsync . /pyboard
+```
 
 ### First boot
 
-After this MEOWTON should boot and you should see something like this:
+When booting meowton use a serial terminal program to monitor your serial port, you'll get something like this:
 
 ![](img/firstboot.png)
 
