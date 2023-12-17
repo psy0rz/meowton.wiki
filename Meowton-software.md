@@ -55,6 +55,7 @@ After installing rshell via python pip, you can use something like:
 ```
 rshell -p /dev/ttyUSB0  rsync . /pyboard
 ```
+(i'm using linux so /dev/ttyUSB0 is my serial port)
 
 ### First boot
 
