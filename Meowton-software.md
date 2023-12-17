@@ -57,6 +57,8 @@ rshell -p /dev/ttyUSB0  rsync . /pyboard
 ```
 (i'm using linux so /dev/ttyUSB0 is my serial port)
 
+Note: If you want to do some actual development, you can look at the `autoupload` script. It will automaticly upload changed files to the esp32 and monitor the serial port. (in linux)
+
 ### First boot
 
 When booting meowton use a serial terminal program to monitor your serial port, you'll get something like this:
