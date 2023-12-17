@@ -43,20 +43,18 @@ I just released 1.0, so for now its the same as master. But i might make some hu
 
 ## Uploading meowton to your ESP32
 
-Notes: 
-
-* I use `vscode` with the `pymakr` extension to upload the files to the ESP32.
-* Make sure you only open the `micropython` directory, and not the whole repository.
 
 First copy `config.py.example` to `config.py` and edit it.
 
 Its important you enter your WIFI-settings. The other settings are not important right now.
 
+
+NOTE: it seems the vscode pymakr plugin is horrible broken and stays that way. For now i use `rshell` to upload.
+
 Now press the upload button in the bar to actually upload the files. You'll see something like this:
 
 ![](img/first%20upload.png)
 
-NOTE: pymakr or the esp sometimes have issues after you uploaded a few times. In that case a reset via the actual reset button usually helps. Or press ctrl-c a few time. Or close the window by clicking the trashcan.
 
 ### First boot
 
