@@ -3,7 +3,7 @@
 
 The food dispenser can dispense small amounts of food.
 
-[[https://media.printables.com/media/prints/4558/images/5641177_4f36aa8e-80a3-4491-93cc-cf03b0e9a0be_2fd2cc47-2ca1-4bda-aff6-75a4ad9ed9b3/thumbs/inside/1280x960/png/assembly-1.webp]]
+![](https://media.printables.com/media/prints/4558/images/5641177_4f36aa8e-80a3-4491-93cc-cf03b0e9a0be_2fd2cc47-2ca1-4bda-aff6-75a4ad9ed9b3/thumbs/inside/1280x960/png/assembly-1.webp)
 
 So far i only tested it with my specific brand of cat food, so i don't know how well it works with larger or smaller food. I tried to leave enough margin as possible so i hope its fine. 
 
