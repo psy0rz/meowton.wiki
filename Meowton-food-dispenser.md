@@ -27,10 +27,11 @@ This part actually took the most time to develop, test and refine. There where m
 
 ## 3D printed parts and models
 
-You can find them at either of these sites:
+You can find them at each of these sites:
 
 * https://www.thingiverse.com/thing:3362147
 * https://www.prusaprinters.org/prints/4558-meowton-pet-food-dispenser
+* https://makerworld.com/en/models/13702
 
 ## Electronics
 
