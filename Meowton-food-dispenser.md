@@ -41,6 +41,7 @@ You can find it here:
 
 Its cheap, works well and is simple to use without any extra driver boards.
 
+Try to find one that says it has metal gears, those are more reliable.
 
 # Assembly
 
