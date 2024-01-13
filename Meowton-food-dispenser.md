@@ -48,5 +48,7 @@ Its cheap, works well and is simple to use without any extra driver boards.
 
 Assembly is pretty easy, just slide/click everything in place and use the above image as guide.
 
+You need to use one of those plastic levers that comes with the servo. You might need to snip one to make it fit in the rotating part.
+
 
 
