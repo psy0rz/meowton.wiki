@@ -3,7 +3,7 @@
 
 The food dispenser can dispense small amounts of food.
 
-[[https://cdn.thingiverse.com/renders/a9/18/9e/a3/d0/75ec2c85d9f971e1ca8440b03eab5ac7_preview_featured.jpg]]
+[[https://media.printables.com/media/prints/4558/images/5641177_4f36aa8e-80a3-4491-93cc-cf03b0e9a0be_2fd2cc47-2ca1-4bda-aff6-75a4ad9ed9b3/thumbs/inside/1280x960/png/assembly-1.webp]]
 
 So far i only tested it with my specific brand of cat food, so i don't know how well it works with larger or smaller food. I tried to leave enough margin as possible so i hope its fine. 
 
@@ -25,19 +25,12 @@ This part actually took the most time to develop, test and refine. There where m
 
 # Requirements 
 
-## 3D printed parts
+## 3D printed parts and models
 
 You can find them at either of these sites:
+
 * https://www.thingiverse.com/thing:3362147
 * https://www.prusaprinters.org/prints/4558-meowton-pet-food-dispenser
-
-Usually you would print the silo yourself.  (Its possible to use an existing transparant jar, but it has to fit exactly. The jar I used is pretty obscure, i'll try to find something more common and standard and adjust the design.)
-
-If you use translucent PLA or PETG, you can also see the food. 
-
-This part was designed to be easy printable without supports.
-
-Feel free to improve the design in Fusion 360 and share it: https://a360.co/2U9I4nc
 
 ## Electronics
 
