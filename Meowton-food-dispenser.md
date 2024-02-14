@@ -53,5 +53,5 @@ Assembly is pretty easy, just slide/click everything in place and use the above 
 
 You need to use one of those plastic levers that comes with the servo. You might need to snip one to make it fit in the rotating part.
 
-
+**Use sandpaper to smooth out any sharp points/edges on the red rotator thingy.**
 
