@@ -1,4 +1,4 @@
-![logo](https://raw.githubusercontent.com/psy0rz/meowton/blob/rpi/logo/meowton-colored.png)
+![logo](https://raw.githubusercontent.com/psy0rz/meowton/rpi/logo/meowton-colored.png)
 
 # TLDR
 
