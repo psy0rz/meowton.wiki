@@ -1,4 +1,4 @@
-# Description
+# Introductions
 
 This scale will measure the food that the cat eats with great precision.
 
@@ -10,9 +10,9 @@ This scale will measure the food that the cat eats with great precision.
 * Reliable
 * Very precise: 0.1g
 
-## Requirements
+# Requirements
 
-### 3D printed parts
+## 3D printed parts
 
 You can find them at either of these sites:
 
@@ -23,7 +23,7 @@ You can find them at either of these sites:
 
 The loadcell is very sensitive when too much load is applied: I used some compliant design tricks to make the scale flex when a cat steps on the bowl.
 
-### Load cell
+## Load cell
 
 The most critical part is a 100g loadcell of a specific size.
 
@@ -38,14 +38,14 @@ Dimensions:
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/loadcell.png)
 
 
-### Screws/bolts
+## Screws/bolts
 
 I only have european measurements:
 
 * 4 x M3 Bolt, 15mm length
 * 2 x M3 Nut
 
-## Assembly
+# Assembly
 
 Use this exploded view as a guide on how to assemble it:
 
@@ -53,17 +53,17 @@ Use this exploded view as a guide on how to assemble it:
 
 Dont forget the small red spacer!
 
-### Load cell
+## Load cell
 
 Make sure the loadcell is connected such that the ARROW points down and is connected to the moving RED part.
 
 Bolt and screw the loadcell to the green and red parts. One side of the loadcell has threads, the other side needs the nuts.
 
-### Alignment
+## Alignment
 
 Make sure everything is aligned, and the red part doesnt touch the green part.
 
-## Result
+# Result
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/inside.jpg)
 
