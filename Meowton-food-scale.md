@@ -4,8 +4,8 @@ This scale will measure the food that the cat eats with great precision.
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/drawing.png)
 
-* Easier to print and assemble
-* Easier to clean
+* Easy print and assemble
+* Easy to clean
 * Cat proof
 * Reliable
 * Very precise: 0.1g
