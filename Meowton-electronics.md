@@ -17,7 +17,8 @@ An overview, I'll try to make the next version less messy:
 I recommend soldering everything, instead of using breadboards. (Those are less reliable)
 ## Rapsberry PI
 
-Everything will be connected to the Raspberry PI (RPI):
+Everything will be connected to the Raspberry PI (RPI).
+For reference heres the pinout:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/rpi%20pins.png)
 
@@ -39,9 +40,15 @@ Connect the HX711 to the Raspberry:
 * DT to RPI GPIO 23 
 * SCK to RPI GPIO 24 
 
-
 ## Cat scale load cell
-        self.cat_reader = SensorReader(name, 27, 17, sim, self.cat_scale.measurement)
+
+Connect the HX711 to the Raspberry:
+
+* GND to GND
+* VCC to 3v3
+* DT to RPI GPIO 27 
+* SCK to RPI GPIO 17 
+
 
 
 ## Servo motor pinout
