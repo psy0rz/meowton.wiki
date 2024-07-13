@@ -47,41 +47,16 @@ Now add the food dispenser and food scale:
 
 [Food scale build instructions.](Meowton-food-scale)
 
-## The electronics
+## The electronics and software
 
-[[https://raw.githubusercontent.com/psy0rz/meowton/master/examples/display.jpg]]
 
-* Always required, unless you use something else.
-* Display is optional. (currently disabled in software, use the webinterface)
-* Based on one ESP32 with micropython.
-* Currently using a breadboard, but ill try to make a nice PCB in the future.
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
 
-[Build instructions.](Meowton-electronics) 
 
-## The software
-
-![](img/app/Selection_037.png)
-
-* The heart of the operation.
-* Has a nice web interface.
-* Hardware configuration and calibration can be done via the interface.
-* You need to complete the previous modules.
+[Electronics build instructions.](Meowton-electronics) 
 
 [Install and config instructions](Meowton-software)
 
-## The database
-
-[[https://raw.githubusercontent.com/psy0rz/meowton/master/graphs/Selection_025.png]]
-
-* Can collect food and weight stats.
-* The white line shows average weight measured each day.
-* The green area shows safe weight change range. (currently +/- 1% of body weight per week)
-* The yellow dots is the total of amount of food eaten per day.
-* Uses InfluxDB and Grafana.
-* TODO: I'll try to provide a public database that can be used for free.
-* Example: https://snapshot.raintank.io/dashboard/snapshot/409BpeEfwtKrdCaWA6GnIHySgh69k2VS
-
-[More info.](Meowton-database)
 
 ## The RFID scanner
 
