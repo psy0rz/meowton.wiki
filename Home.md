@@ -27,22 +27,19 @@ The Meowton project was designed to measure the weight of your pets and automati
 
 # Build instructions
 
-First you need a base plate 
-
 ## The cat scale
-[[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
 
-* Weighs your pets while they are eating.
-* Works with multiple pets, but weights need to be in different ranges. (e.g. never cross each other.)
-* Great to monitor diets and health.
-* Optionally use [The database](Meowton-database) to track progress.
-* Can be used as a general purpose precision scale for other projects (max 20kg?)
+Start with the base plate and cat scale:
 
-[Build instructions.](Meowton-cat-scale)
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/overview.jpg)
+
+
+
+[Cat scale build instructions.](Meowton-cat-scale)
 
 ## The food dispenser
 
-[[https://cdn.thingiverse.com/renders/a9/18/9e/a3/d0/75ec2c85d9f971e1ca8440b03eab5ac7_preview_featured.jpg]]
+
 
 * Can spread a daily food quota out over the whole day.
 * Can dispense fairly small portions. (a few grams) 
