@@ -1,5 +1,7 @@
 # Introduction
 
+For installation instructions, see end of this page.
+
 ## Main screen
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/main.png)
 
@@ -19,6 +21,7 @@
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/calibration.png)
 
+# Installation 
 
 * Install your RPI with rpi-imager with Ubuntu server 22 64-bit
 
