@@ -3,13 +3,13 @@
 
 The food dispenser can dispense small amounts of food.
 
-![](https://media.printables.com/media/prints/4558/images/5641177_4f36aa8e-80a3-4491-93cc-cf03b0e9a0be_2fd2cc47-2ca1-4bda-aff6-75a4ad9ed9b3/thumbs/inside/1280x960/png/assembly-1.webp)
+[[https://github.com/psy0rz/meowton/blob/rpi/3d/dispenser/drawing.png]]
 
 So far i only tested it with my specific brand of cat food, so i don't know how well it works with larger or smaller food. I tried to leave enough margin as possible so i hope its fine. 
 
 The size of the food i'm using:
 
-[[https://cdn.thingiverse.com/renders/b2/c2/36/04/bb/91b4d08028e6603ac1419279fe830ba9_preview_featured.jpg]]
+[[https://github.com/psy0rz/meowton/blob/rpi/3d/foodsize.jpg]]
 
 
 Differences compared to most other printable dispensers out there:
@@ -34,9 +34,6 @@ You can find in this repo or on each of these sites:
 * https://makerworld.com/en/models/137020
 * Onshape drawing: https://cad.onshape.com/documents/93ee1e60733b0a2f7b8a5d07/w/48fa31c286a1cac4ad3315ec/e/9ef973820fcd2191f34f2d17
 
-
-
-
 ## Electronics
 
 You only need one continuous rotation servo, the MG995. **Make sure its 360 degrees continuous rotation, and not a normal servo!**
@@ -48,11 +45,17 @@ Try to find one that says it has metal gears, those are more reliable.
 
 # Assembly
 
-![](https://media.printables.com/media/prints/4558/images/5641176_1b748d9c-a140-4179-b4bd-c925412c63ee_4543a917-b965-49fb-aadd-708079f27759/thumbs/inside/1920x1440/png/assembly-1-1.webp)
+[[https://github.com/psy0rz/meowton/blob/rpi/3d/dispenser/exploded.png]]
 
 Assembly is pretty easy, just slide/click everything in place and use the above image as guide.
 
 You need to use one of those plastic levers that comes with the servo. You might need to snip one to make it fit in the rotating part.
 
 **Use sandpaper to smooth out any sharp points/edges on the red rotator thingy.**
+
+# Result
+
+[[https://github.com/psy0rz/meowton/blob/rpi/3d/dispenser/front.jpg]]
+
+[[https://github.com/psy0rz/meowton/blob/rpi/3d/dispenser/above.jpg]]
 
