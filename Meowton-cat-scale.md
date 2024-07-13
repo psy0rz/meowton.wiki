@@ -41,19 +41,8 @@ You need loadcells that are 34mm x 34mm, like these:
 Link: https://www.aliexpress.com/item/1005005455218016.html
 
 
-
 Not all sellers mention the measurements so pay attention. The Onshape drawing is easy to modify if you want to use other loadcells.
 
-
-The main part are 4 x 5Kg loadcells.
-
-Its imporant you have exactly the correct type, since the plastic parts are made to exactly fit.
-
-I ordered these: https://www.aliexpress.com/item/1kg-5kg-10kg-small-range-weighing-pressure-sensor-load-cell-set-weight-sensor-set-sensor-HX711AD/32765498523.html
-
-I dont know if there is some kind of size standard for these things, but at least they specify the dimensions.
-
-I've made the Fusion 360 design parametric, so you should be able to adjust it quite easy.
 
 Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
