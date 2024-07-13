@@ -1,6 +1,6 @@
 # Meowton Electronics 
 
-## Requirements
+# Requirements
 
 * Rapsberry PI: Version 2 or higher (Pi zero and rapsberry pi 1 are probably too slow)
 * Servo motor, see [Food dispenser](Meowton-food-dispenser)
@@ -8,23 +8,24 @@
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
 
-## Overview
-
-I'll try to make the next one less messy:
+An overview, I'll try to make the next one less messy:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
 
+# Assembly
 
-## HX711 converters
+I recommend soldering everything, instead of using breadboards. (Those are less reliable)
 
-![](img/20200728_214450.resized.jpg)
+## Food load cell.
 
-Each loadcell has to be connected to a board in the same way:
+Connect the foodcell to the HX711 board:
 
 * Red wire: E+
 * Black wire: E-
 * White wire: A-
 * Green wire: A+
+
+Connect the 
 
 ## Servo motor pinout
 
