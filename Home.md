@@ -49,14 +49,12 @@ Now add the food dispenser and food scale:
 
 ## The electronics and software
 
-After you've done all of the above, its time to connect everything together.
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/main.png)
 
+After you've done all of the above, its time to connect everything together: [Electronics build instructions.](Meowton-electronics) 
 
-[Electronics build instructions.](Meowton-electronics) 
-
-[Install and config instructions](Meowton-software)
+And then you can install the software on the RPI: [Install and config instructions](Meowton-software)
 
 
 
