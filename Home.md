@@ -10,28 +10,20 @@
 
 # Introduction
 
-[[https://cdn.thingiverse.com/renders/46/2a/fd/84/41/26297a73e9c0a18b2d931fa420fa695f_preview_featured.jpg]]
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/mogwai.jpg)
 
 The Meowton project was designed to measure the weight of your pets and automatically feed your pets according to their diets. 
 
-The whole project is designed with modularity and flexibility in mind. It's perfectly possible to only use parts of this project and modify things for your situation.
-
-Although I created this for cats, I hope someone will soon create a modified version for dogs or other situations. Ill try to update the wiki with links to interesting modified versions.
-
 # How does it work?
 
-**Check out the [youtube channel of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g/featured) to see how it works** (its updated daily)
-
-The full system uses all the modules mentioned below and is the one i currently use to successfully diet one of my cats:
+**Check out the [youtube channel of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g/featured) to see how it works** 
 
 * Each cat has a certain food quota per day. The quota is increased when its feeding time, and decreased whenever the cat is eating. 
-* We try to get the cat used to a schedule (default 4 times a day), but if the cat has quota left it can eat whenever it desires.
+* We try to get the cat used to a schedule, but if the cat has quota left it can eat whenever it desires.
 * The scale will identify the cat by its weight. (No RFID support yet, so the weights of the cats should be in different ranges)
-* As long as the quota of the cat is >0, the dispenser will keep dispensing food. (if the bowl is empty)
+* The cat can keep eating as long as it has quota.
 * The food scale measures exactly how much your cat eats and updates the quota.
-* When the cat leaves the scale, the collected data will be send to the database. 
-* When all the cats have a positive quota, the system will also dispense food in the bowl. This way the cats know when its feeding time, and prevents them from obsessively hanging around the scale.
-* Added bonus is that you can sometimes detect your cat is sick, because of sudden weight changes.
+* It creates nice graphs to track your cats weight.
 
 # Meowton modules
 
@@ -41,8 +33,7 @@ These are the modules:
 * [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating. [REQUIRED]
 * [The electronics](Meowton-electronics) to control everything and show stuff on a display. [REQUIRED]
 * [The software](Meowton-software) has a nice webinterface to view the status and configure stuff. [REQUIRED] 
-* [The database](Meowton-database) to record weight and food intake and create nice graphs. (InfluxDB + Grafana) Also shows you if your pet is loosing or gaining weight too fast. [OPTIONAL] 
-* [The RFID scanner](Meowton-rfid-scanner) to identify your pet by their microchip (not created yet)
+
 
 Below we will describe all the modules.
 
