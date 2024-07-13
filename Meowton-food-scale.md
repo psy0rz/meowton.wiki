@@ -55,7 +55,7 @@ Dont forget the small red spacer!
 
 ## Load cell orientation
 
-Make sure the loadcell is connected such that the ARROW points down and is connected to the moving RED part.
+Make sure the loadcell is mounted correctly: The ARROW points down and is connected to the moving RED part.
 
 Bolt and screw the loadcell to the green and red parts. One side of the loadcell has threads, the other side needs the nuts.
 
