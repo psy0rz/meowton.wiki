@@ -53,7 +53,7 @@ Use this exploded view as a guide on how to assemble it:
 
 Dont forget the small red spacer!
 
-## Load cell
+## Load cell orientation
 
 Make sure the loadcell is connected such that the ARROW points down and is connected to the moving RED part.
 
