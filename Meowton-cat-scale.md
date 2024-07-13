@@ -55,7 +55,9 @@ Make sure to leave enough clearance for the scale plate:
 The loadcells should fit nicely in the holder, there is a gap for the cables:
 
 
-![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/overview.jpg)
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/loadcell.jpg)
+
+
 
 ## Stops
 
