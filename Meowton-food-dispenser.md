@@ -27,19 +27,20 @@ This part actually took the most time to develop, test and refine. There where m
 
 ## 3D printed parts and models
 
-You can find them at each of these sites:
+You can find in this repo or on each of these sites:
 
 * https://www.thingiverse.com/thing:3362147
 * https://www.prusaprinters.org/prints/4558-meowton-pet-food-dispenser
 * https://makerworld.com/en/models/137020
+* Onshape drawing: https://cad.onshape.com/documents/93ee1e60733b0a2f7b8a5d07/w/48fa31c286a1cac4ad3315ec/e/9ef973820fcd2191f34f2d17
+
+
 
 
 ## Electronics
 
 You only need one continuous rotation servo, the MG995. **Make sure its 360 degrees continuous rotation, and not a normal servo!**
 
-You can find it here:
- * https://www.aliexpress.com/item/2pcs-lot-Servo-360-Degree-Continuous-Rotation-Servo-MG995-Metal-Gear-Arduino-Servo-Digital-Servo-High/2049017834.html
 
 Its cheap, works well and is simple to use without any extra driver boards.
 
