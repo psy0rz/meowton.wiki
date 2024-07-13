@@ -5,12 +5,9 @@ The food dispenser can dispense small amounts of food.
 
 [[https://github.com/psy0rz/meowton/blob/rpi/3d/dispenser/drawing.png]]
 
-So far i only tested it with my specific brand of cat food, so i don't know how well it works with larger or smaller food. I tried to leave enough margin as possible so i hope its fine. 
-
-The size of the food i'm using:
+Should work with most brands of dry cat food. The size of the food i'm using:
 
 [[https://github.com/psy0rz/meowton/blob/rpi/3d/foodsize.jpg]]
-
 
 Differences compared to most other printable dispensers out there:
 * Easy to print
@@ -19,9 +16,8 @@ Differences compared to most other printable dispensers out there:
 * Does not jam or crush food
 * Does not make loud scary noises.
 * Reliable
-* Hard to cheat with by cat. (needs more testing, but works for my cats :P )
-
-This part actually took the most time to develop, test and refine. There where many redesigns.
+* Hard to cheat with by cat.
+* Can run for only 100mS to dispense very small amounts of food.
 
 # Requirements 
 
