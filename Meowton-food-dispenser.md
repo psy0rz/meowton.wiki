@@ -23,7 +23,7 @@ Differences compared to most other printable dispensers out there:
 
 ## 3D printed parts and models
 
-You can find in this repo or on each of these sites:
+You can find them in this repo, or on any of these sites: 
 
 * https://www.thingiverse.com/thing:3362147
 * https://www.prusaprinters.org/prints/4558-meowton-pet-food-dispenser
