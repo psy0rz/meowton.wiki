@@ -19,7 +19,7 @@ I use 'Complate'. Almost the same as 'Trespa'. Its an extremely durable material
 
 You need a wooden plate to screw all the 3d printed parts onto. The plate is also needed for weight so it doesnt slip around when the cat jumps off. 
 
-I recommend a size of 46cm x 33 cm
+I recommend a size of 46cm x 33 cm, to fit all the meowton parts.
 
 
 ## 3D printed parts
