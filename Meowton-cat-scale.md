@@ -1,45 +1,28 @@
-# Description
+# Introduction
 
 The cat scale will measure the cat with great precision.
 
-[[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/drawing.png)
 
-**Do not use the scale for weights that are too far above 5kg. If you step on the scale it will probably break all your loadcells instantly!** 
 
-## Updates
+# Requirements
 
-### Version 3
-
-Fixed in this version:
-
-* Protection against sideway forces from cats jumping of.
-* More room for electronics
-* Smaller printed parts (for smaller printers)
-* Flexible choice of scale plate.
-  
-In the previous version I had to "do stuff" sometimes, like realigning loadcells or fixing the plate. The new version has been used for weeks and doesnt ever require intervention.
-
-That version was more of a proof of concept, to see if I could make something snap-fit without screws. (I could, but i shouldn't. The new version requires more screws, but screw it.  ;)
-
-## Requirements
-
-### Scale plate
+## Scale plate
 
 You need a 30cm x 30cm plate for the cat to sit on. It can be any material you like, as long as its flat and stiff enough.
 
 You can make it bigger as well, the position of the loadcells is flexible.
 
-I use 'Complate'. Almost the same as 'Trespa'. Its extremely durable material, but expensive and hard to saw. I bought one huge plate and had them saw it in 6 plates for me. (since i need more than one scale for testing)
+I use 'Complate'. Almost the same as 'Trespa'. Its an extremely durable material and it looks nice.
 
-You can also use floor tiles, but it helps if the plate isn't too cold so the cat likes to sit on the plate. :)
-
-### Base plate
+## Base plate
 
 You need a wooden plate to screw all the 3d printed parts onto. The plate is also needed for weight so it doesnt slip around when the cat jumps off. 
 
-I dont know the size, but make sure you leave room for the feeder as well.
+I recommend a size of 46cm x 33 cm
 
-### 3D printed parts
+
+## 3D printed parts
 
 You can find them here:
 * https://www.thingiverse.com/thing:3356816
@@ -48,7 +31,7 @@ Its important that the long bars are printed in the correct Z-axis orientation. 
 
 Feel free to improve the design and share it: https://a360.co/2X3BrGU
 
-### Loadcell 
+## Loadcell 
 
 The main part are 4 x 5Kg loadcells.
 
@@ -63,7 +46,7 @@ I've made the Fusion 360 design parametric, so you should be able to adjust it q
 Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
 
-## Assembly
+# Assembly
 
 I designed this scale with in a way it requires no glue and only screws and wooden base plate.
 
@@ -73,7 +56,7 @@ Assembly should be quite easy:
 
 NOTE: The bars can be in any orientation you like, as long as the contact points with the are roughly somewhere in the corner.
 
-### 1. Start with the corners.
+## 1. Start with the corners.
  
 Put the scale plate on the base plate as a guide for the corners.
 
@@ -122,3 +105,5 @@ If you built one, place let me know, or better yet upload a make to thingiverse,
 These are some problems i can think of, that didn't happen to me yet, but can be an issue for other people.
 
 * A determined cat might be able to get UNDER the scale by pushing it up. Perhaps we should develop some snap-on caps on the corners that prevent this.
+
+# Result 
