@@ -16,7 +16,7 @@ The Meowton project was designed to measure the weight of your pets and automati
 
 # How does it work?
 
-**Check out the [youtube channel of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g/featured) to see how it works** 
+**Check out the [youtube channel of my cats](https://www.youtube.com/channel/UC91dBCCF5MRUt8zm8YhqT_g/featured) to see a demo** 
 
 * Each cat has a certain food quota per day. The quota is increased when its feeding time, and decreased whenever the cat is eating. 
 * We try to get the cat used to a schedule, but if the cat has quota left it can eat whenever it desires.
@@ -25,17 +25,9 @@ The Meowton project was designed to measure the weight of your pets and automati
 * The food scale measures exactly how much your cat eats and updates the quota.
 * It creates nice graphs to track your cats weight.
 
-# Meowton modules
+# Build instructions
 
-These are the modules:
-* [The cat scale](Meowton-cat-scale) to measure your pets while it's eating. [REQUIRED]
-* [The food dispenser](Meowton-food-dispenser) to automatically dispense food according to your pets diet. [REQUIRED]
-* [The food scale](Meowton-food-scale) to measure exactly how much each pet is eating. [REQUIRED]
-* [The electronics](Meowton-electronics) to control everything and show stuff on a display. [REQUIRED]
-* [The software](Meowton-software) has a nice webinterface to view the status and configure stuff. [REQUIRED] 
-
-
-Below we will describe all the modules.
+First you need a base plate 
 
 ## The cat scale
 [[https://cdn.thingiverse.com/renders/a8/34/72/35/39/a44a0ca4223e4e143e05baf60ac26ae2_preview_featured.jpg]]
