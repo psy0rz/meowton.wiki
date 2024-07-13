@@ -51,6 +51,7 @@ Use this exploded view as a guide on how to assemble it:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/exploded.png)
 
+Dont forget the small red spacer!
 
 ### Load cell
 
