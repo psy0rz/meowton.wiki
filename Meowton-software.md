@@ -9,13 +9,25 @@ apt purge snapd multipath-tools
 systemctl disable --now unattended-upgrades.service packagekit
 ```
 
+* Clone this repository and go to the src directory
 
-* install podman and build/start image
+* Install podman and build/start image:
 
 ```console
 apt install podman-docker -y
 ./podman-build.sh
 ```
+
+This will take a few minutes.
+
+This also makes sure it automaticly starts on reboot.
+
+* Connect to webinterface at port 80
+
+From there you should be able to calibrate both the cat scale and food scale.
+
+
+
 
 
 
