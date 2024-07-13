@@ -2,6 +2,17 @@
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/main.png)
 
 
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/graph.png)
+
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/schedule.png)
+
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/feeder.png)
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/calibration.png)
+
+
 * Install your RPI with rpi-imager with Ubuntu server 22 64-bit
 
 * cleanup useless overhead on the RPI
