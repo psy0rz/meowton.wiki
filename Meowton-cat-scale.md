@@ -26,85 +26,48 @@ I recommend a size of 46cm x 33 cm, to fit all the meowton parts.
 
 You can find them here:
 * https://www.thingiverse.com/thing:3356816
-
-Its important that the long bars are printed in the correct Z-axis orientation. This ensures optimal strength for holding the loadcells in place. Tested with a 6Kg cat for a few months now ;)
-
-Feel free to improve the design and share it: https://a360.co/2X3BrGU
+Note: You need to print 4 of each.
 
 ## Loadcell 
 
-You need loadcells that are 34mm x 34mm, like these:
-
+You need 4 loadcells that are 34mm x 34mm, like these:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/loadcell%20shop.png)
 
 Link: https://www.aliexpress.com/item/1005005455218016.html
 
-
 Not all sellers mention the measurements so pay attention. The Onshape drawing is easy to modify if you want to use other loadcells.
-
 
 Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
-
 # Assembly
 
-I designed this scale with in a way it requires no glue and only screws and wooden base plate.
+## Loadcell holders
 
-Assembly should be quite easy:
+First screw the four loadcell holders to the base plate.
 
-[[https://cdn.thingiverse.com/assets/6c/e1/2c/19/cf/large_display_scale_3_v39.resized.png]]
+Make sure to leave enough clearance for the base plate: 
 
-NOTE: The bars can be in any orientation you like, as long as the contact points with the are roughly somewhere in the corner.
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/clearing.png)
 
-## 1. Start with the corners.
- 
-Put the scale plate on the base plate as a guide for the corners.
+## Loadcells
 
-Make sure there is about 1mm room between the plate and each corner: 
+The loadcells should fit nicely in the holder, there is a gap for the cables:
 
-[[https://cdn.thingiverse.com/assets/f8/cf/c6/31/18/featured_preview_20200728_163749.resized.jpg]]
 
-Its very important that the plate moves freely and isn't jamming on any of the corners. 
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/overview.jpg)
 
-### 2. Insert loadcell into the bars and scalejoint parts.
+## Stops
 
-**Handle the white part of the loadcells gently!**
+Add the scale plate and the stops. The stops are to make sure the plate cant come off.
 
-Push the loadcell into the bar and scale-joint as shown below. Make sure you slide the cable through the hole first:
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/stopper.png)
 
-[[https://cdn.thingiverse.com/assets/35/e1/d9/2a/e1/featured_preview_20200728_184928.resized.jpg]]
-
-**Important: The arrow on the loadcell should point down and be in the part that contacts the scale.**
-
-### 3. Screw the loadbars to the base plate
-
-Screw the loadbars to the base plate:
-
-[[https://cdn.thingiverse.com/assets/c1/c8/e2/16/45/featured_preview_20200728_163820.resized.jpg]]
-
-You can use any orientation you like, i made sure i had all the room for the electonics and stuff, since the cables where long enough.
-
-### 4. Add scale plate and marvel. :) 
-
-Check if everything seems to fit nicely:
-
-[[https://cdn.thingiverse.com/assets/ca/45/9d/4b/3a/featured_preview_20200728_163730.resized.jpg]]
-
-Make sure the bottom of the loadcell doesnt touch the baseplate anywhere: 
-
-[[https://cdn.thingiverse.com/assets/57/15/c2/89/57/featured_preview_20200728_163721.resized.jpg]]
-
-(1mm should be enough room, it barely moves if a cat is on it)
-
-### 5. Let me know if you built it.
-
-If you built one, place let me know, or better yet upload a make to thingiverse, so i know my existing has any meaning. :)
-
-## Potential issues/improvements
-
-These are some problems i can think of, that didn't happen to me yet, but can be an issue for other people.
-
-* A determined cat might be able to get UNDER the scale by pushing it up. Perhaps we should develop some snap-on caps on the corners that prevent this.
 
 # Result 
+
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/overview.jpg)
+
+
+
