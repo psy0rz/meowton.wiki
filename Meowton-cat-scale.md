@@ -27,6 +27,7 @@ I recommend a size of 46cm x 33 cm, to fit all the meowton parts.
 You can find them here:
 * https://www.thingiverse.com/thing:3356816
 * https://www.printables.com/model/4560-precision-pet-scale-v5
+* https://makerworld.com/en/models/539282
 * Onshape drawing: https://cad.onshape.com/documents/018f1f928029c26fc4ab6f4c/w/0fb7423e5ad1ac1e16545b5b/e/21b1fcd3d101a8e713ab59d7
 
 ## Loadcell 
