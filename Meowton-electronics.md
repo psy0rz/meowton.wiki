@@ -26,6 +26,15 @@ Connect the foodcell to the HX711 board:
 * Green wire: A+
 
 Connect the 
+Pin 23 to DT
+Pin 24 to SCK
+
+
+
+
+## Cat scale load cell
+        self.cat_reader = SensorReader(name, 27, 17, sim, self.cat_scale.measurement)
+
 
 ## Servo motor pinout
 
