@@ -60,8 +60,9 @@ Make sure everything is aligned, and the red part doesnt touch the green part.
 
 # Result
 
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/inside.jpg)
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/complete.jpg)
 
 
-![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/inside.jpg)
+
