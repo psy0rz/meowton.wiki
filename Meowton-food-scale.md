@@ -37,6 +37,7 @@ Dimensions:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/loadcell.png)
 
+Note: Also get the HX711 converters, see [Electronics requirements](Meowton-electronics.md)
 
 ## Screws/bolts
 
