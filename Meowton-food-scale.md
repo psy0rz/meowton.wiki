@@ -14,7 +14,7 @@ This scale will measure the food that the cat eats with great precision.
 
 ## 3D printed parts
 
-You can find them at either of these sites:
+You can find them in this repo, or on any of these sites: 
 
 * https://www.thingiverse.com/thing:3355640 
 * https://www.printables.com/model/4561-precision-pet-food-scale-v5
