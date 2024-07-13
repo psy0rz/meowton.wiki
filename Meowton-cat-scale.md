@@ -66,7 +66,7 @@ Add the scale plate and the stops. The stops are to make sure the plate cant com
 
 # Result 
 
-
+(only 2 of the 4 stops are added in this picture)
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/overview.jpg)
 
