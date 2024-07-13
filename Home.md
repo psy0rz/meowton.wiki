@@ -33,31 +33,19 @@ Start with the base plate and cat scale:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/overview.jpg)
 
-
+Make sure to align it to the edge of the build plate, so that there is room left for the dispenser and food scale.
 
 [Cat scale build instructions.](Meowton-cat-scale)
 
-## The food dispenser
+## Food dispenser and scale
 
+Now add the food dispenser and food scale:
 
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/dispenser/front.jpg)
 
-* Can spread a daily food quota out over the whole day.
-* Can dispense fairly small portions. (a few grams) 
-* To feed/diet multiple cats and also prevent "cheating" by food stealing, combine with [[Meowton-cat-scale]] and [[Meowton-food-scale]].
-* Usuable as a standalone food dispenser for other projects.
+[Food dispenser build instructions.](Meowton-food-dispenser)
 
-[Build instructions.](Meowton-food-dispenser)
-
-## The food scale
-
-![](img/foodscale%204%20v19%20completed%20crop.png)
-
-* Can measure amount of eaten food in realtime.
-* Is precise enough to measure weight of individual food chunks.
-* Is build to measure small portions (fits up to 10g?), used in combination with [[Meowton-food-dispenser]].
-* Can be used as standalone generic purpose precision scale for other projects.
-
-[Build instructions.](Meowton-food-scale)
+[Food scale build instructions.](Meowton-food-scale)
 
 ## The electronics
 
