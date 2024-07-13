@@ -24,7 +24,7 @@ I recommend a size of 46cm x 33 cm, to fit all the meowton parts.
 
 ## 3D printed parts
 
-You can find them on any of these sites:
+You can find them in this repo, or on any of these sites: 
 * https://www.thingiverse.com/thing:3356816
 * https://www.printables.com/model/4560-precision-pet-scale-v5
 * https://makerworld.com/en/models/539282
