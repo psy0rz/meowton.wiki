@@ -10,7 +10,6 @@ This scale will measure the food that the cat eats with great precision.
 * Reliable
 * Very precise: 0.1g
 
-
 ## Requirements
 
 ### 3D printed parts
@@ -30,13 +29,10 @@ You can find it here: https://www.aliexpress.com/item/0-100g-200g-300g-750g-Elec
 
 **Use the 100g version.**
 
-If anyone knows if this is a specific size or type, let me know. Other types are welcome as well. Internally I call this "type 3".
+Dimensions: 
 
-I made the fusion 360 quite parametric, so adjusting it for other loadcells should be easy. If you modify the Fusion 360 drawings to fit other types, please share them and let me know so i can update the wiki.
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/loadcell.png)
 
-### Base plate
-
-The bowl needs to be bolted down to something, see [Cat scale](Meowton-cat-scale)
 
 ### Screws/bolts
 
@@ -47,11 +43,10 @@ I only have european measurements:
 
 ## Assembly
 
-**The white part of the loadcell is delicate: Make sure you dont apply a lot of force during assembly. This also means dont pull/push the scale too hard when its complete.**
+Use this exploded view as a guide on how to assemble it:
 
-### Overview
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/exploded.png)
 
-![](img/foodscale%204%20v19.resized.png)
 
 ### Load cell
 
