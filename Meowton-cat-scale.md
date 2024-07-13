@@ -33,7 +33,16 @@ Feel free to improve the design and share it: https://a360.co/2X3BrGU
 
 ## Loadcell 
 
-You need loadcells that are 34mm x 34mm
+You need loadcells that are 34mm x 34mm, like these:
+
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/loadcell%20shop.png)
+
+Link: https://www.aliexpress.com/item/1005005455218016.html
+
+
+
+Not all sellers mention the measurements so pay attention. The Onshape drawing is easy to modify if you want to use other loadcells.
 
 
 The main part are 4 x 5Kg loadcells.
