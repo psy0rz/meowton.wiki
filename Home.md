@@ -58,19 +58,5 @@ Now add the food dispenser and food scale:
 [Install and config instructions](Meowton-software)
 
 
-## The RFID scanner
 
-* Can be used to identify pets if their weight is similar.
-
-Still a work in progress: Reading a pet-rfid-chip while they are eating is a bit difficult but should be possible. 
-
-This was the best reader i could find: https://www.aliexpress.com/item/134-2K-Long-distance-RFID-AGV-Animal-Tag-Reader-Module-TTL-Interface-ISO11784-85-FDX-B/32833759686.html?spm=a2g0s.9042311.0.0.27424c4dm3EOa9
-
-Its quite expensive and i still wasnt able to read the chip reliable during eating. Have to do some more reseach and testing. 
-
-There are other commercial products that use their own solution and coils. Maybe print and wind our own huge coil that the cat can step through? Or under the scale?
-
-Tips and help are welcome.
-
-[More info](Meowton-rfid-scanner)
 
