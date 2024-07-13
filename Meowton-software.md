@@ -1,14 +1,21 @@
-# Software
+# Introduction
+
+## Main screen
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/main.png)
 
+## Statistics per cat
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/graph.png)
 
+## Feeding schedule
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/schedule.png)
 
+## Feeder settings 
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/feeder.png)
+
+## Scale calibration
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/calibration.png)
 
