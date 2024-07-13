@@ -54,11 +54,11 @@ Make sure the loadcell is connected such that the ARROW points down and is conne
 
 Bolt and screw the loadcell to the green and red parts. One side of the loadcell has threads, the other side needs the nuts.
 
-#### Alignment
+### Alignment
 
 Make sure everything is aligned, and the red part doesnt touch the green part.
 
-# Result
+## Result
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/inside.jpg)
 
