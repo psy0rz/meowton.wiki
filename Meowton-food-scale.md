@@ -15,8 +15,10 @@ This scale will measure the food that the cat eats with great precision.
 ### 3D printed parts
 
 You can find them at either of these sites:
+
 * https://www.thingiverse.com/thing:3355640 
 * https://www.printables.com/model/4561-precision-pet-food-scale-v5
+* https://makerworld.com/en/models/539192
 * Onshape drawing: https://cad.onshape.com/documents/9340f26131e7427dd97b1150/w/e20ada33870ed0ca4af311dc/e/52bd0c2bf5d7d839de6693d4?renderMode=0&uiState=6692ca8070e9512065fabed7
 
 The loadcell is very sensitive when too much load is applied: I used some compliant design tricks to make the scale flex when a cat steps on the bowl.
