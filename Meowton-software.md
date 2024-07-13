@@ -1,4 +1,6 @@
 # Software
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/main.png)
+
 
 * Install your RPI with rpi-imager with Ubuntu server 22 64-bit
 
