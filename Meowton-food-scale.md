@@ -56,38 +56,12 @@ Bolt and screw the loadcell to the green and red parts. One side of the loadcell
 
 #### Alignment
 
-Its important that the RED part in the above drawing can move freely and doesnt touch the other parts.
+Make sure everything is aligned, and the red part doesnt touch the green part.
 
-Here is a sliced version so you can see whats going on inside:
-
-![](img/foodscale%204.19%20analyse.png)
+# Result
 
 
-As you can see the stuff thats connected to the topside of the loadcell is supposed to "float" and not touch anything.
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/complete.jpg)
 
 
-## Bolt it down
-
-When assembly is done make sure the cables go through the hole, and screw the green part to the base plate.
-
-### Bowl
-
-The bowl (white) should fit loosely into the red part. This is to allow easy maintenance and cleaning.
-
-Its important its loose! If its too tight you will damage the loadcell when removing it.
-
-### Rim
-
-The blue protection rim is to prevent food from falling in and jamming up the red part.
-
-Its fitted pretty loosely, so i might redesign it to snap into it better.
-
-### Victory!
-
-\o/
-
-## Potential issues/improvements
-
-These are some problems i can think of, that didn't happen to me yet, but can be an issue for other people.
-
-* The rim is loose, a cat that is scratching the bowl might remove it and the bowl. We should create a better locking/snapping system for that. When the bowl is removed and it keeps scratching it might even damage the loadcell.
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/inside.jpg)
