@@ -33,6 +33,9 @@ Feel free to improve the design and share it: https://a360.co/2X3BrGU
 
 ## Loadcell 
 
+You need loadcells that are 34mm x 34mm
+
+
 The main part are 4 x 5Kg loadcells.
 
 Its imporant you have exactly the correct type, since the plastic parts are made to exactly fit.
