@@ -49,8 +49,8 @@ Now add the food dispenser and food scale:
 
 ## The electronics and software
 
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/software/main.png)
 
-![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
 
 
 [Electronics build instructions.](Meowton-electronics) 
