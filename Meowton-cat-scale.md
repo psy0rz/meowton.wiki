@@ -46,7 +46,7 @@ Note: Also get the HX711 converters, see [Electronics requirements](Meowton-elec
 
 First screw the four loadcell holders to the base plate.
 
-Make sure to leave enough clearance for the base plate: 
+Make sure to leave enough clearance for the scale plate: 
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/clearing.png)
 
@@ -67,7 +67,8 @@ Add the scale plate and the stops. The stops are to make sure the plate cant com
 # Result 
 
 
-![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/overview.jpg)
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/overview.jpg)
 
 
 
