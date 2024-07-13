@@ -1,24 +1,19 @@
 # Meowton Electronics 
 
-Note: First do a few steps of the [Software part](Meowton-software). This way you're sure the ESP32 works. For example: If you're using the wrong pins it wont boot.
-
 ## Requirements
 
-* ESP32 microcontroller: Meowton is controlled by a single ESP32 controller. Its recommend to use a version with 4MB PSRAM. 
+* Rapsberry PI: Version 2 or higher (Pi zero and rapsberry pi 1 are probably too slow)
 * Servo motor, see [Food dispenser](Meowton-food-dispenser)
-* HX711 converter for each loadcell:
+* Two HX711 converters:
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
-* Breadboard to fit all the electronics on, with jumper cables etc.
-* You can also connect a LCD2004 board to it, but thats currently disabled in the software.
-
-**NOTE:** Links to stores and more info can be found at the various build-instruction pages on this wiki.
 
 ## Overview
 
-I did my best to not make it a too bad of a ratsnest. :)
+I'll try to make the next one less messy:
 
-![](img/20200728_214320.resized.jpg)
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
+
 
 ## HX711 converters
 
