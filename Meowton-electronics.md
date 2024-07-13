@@ -42,6 +42,11 @@ Connect the HX711 to the Raspberry:
 
 ## Cat scale load cell
 
+The 4 loadcells are connected in bridge mode, to one HX711:
+
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/loadcell%20bridge.jpg)
+
+
 Connect the HX711 to the Raspberry:
 
 * GND to GND
@@ -50,12 +55,12 @@ Connect the HX711 to the Raspberry:
 * SCK to RPI GPIO 17 
 
 
-
 ## Servo motor pinout
 
 The servo needs 5 volt and has one of the following pinouts:
 
 ![](img/servoconnect.jpg)
+
 
 ## Breadboard
 
