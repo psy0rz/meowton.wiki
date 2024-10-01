@@ -25,6 +25,8 @@ The Meowton project was designed to measure the weight of your pets and automati
 * The food scale measures exactly how much your cat eats and updates the quota.
 * It creates nice graphs to track your cats weight.
 
+More info about my cats and the things i learned while trying to make a cat lose weight: https://github.com/psy0rz/meowton/discussions/4
+
 # Build instructions
 
 ## The cat scale
