@@ -64,6 +64,12 @@ Bolt and screw the loadcell to the green and red parts. One side of the loadcell
 
 Make sure everything is aligned, and the red part doesnt touch the green part.
 
+## Anti cheating shield
+
+To prevent the cat from eating from the bowl directly, its advised to add some kind of shield around the food scale, like shown in the picture below. (I just stapled whatever i had lying around to it that looked to bekind of nice)
+
+When you have 2 kats it helps to place the whole system on a small side table, or in a corner, so that they kind bother each other too much.
+
 # Result
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/foodscale/inside.jpg)
