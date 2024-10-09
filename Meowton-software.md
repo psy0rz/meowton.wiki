@@ -33,6 +33,10 @@ systemctl disable --now unattended-upgrades.service packagekit
 ```
 
 * Clone this repository and go to the src directory
+```console
+git clone https://github.com/psy0rz/meowton.git
+cd meowton
+```
 
 * Install podman and build/start image:
 
