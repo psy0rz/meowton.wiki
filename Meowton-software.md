@@ -23,7 +23,11 @@ For installation instructions, see end of this page.
 
 # Installation 
 
-* Install your RPI with rpi-imager with Ubuntu server 22 64-bit
+NOTE: it probably works on all kinds of Raspberries and operating systems, but I only tested it on a RPI zero W 2 with Ubuntu server v22 64-bit.
+
+* Install your RPI with rpi-imager with `Ubuntu server v22 64-bit`
+
+Dont forget to configure wifi and enable sshd in rpi-imager.
 
 * cleanup useless overhead on the RPI
 
