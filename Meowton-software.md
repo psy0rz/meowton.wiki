@@ -57,6 +57,29 @@ This also makes sure it automaticly starts on reboot.
 
 From there you should be able to calibrate both the cat scale and food scale.
 
+Note that you can use the mdns hostname to connect, for example: http://hostname.local
+
+
+## First run
+
+As soon as meowton starts, it should run the feeder.
+
+Now its time to check if all the sensors function correctly.
+
+* Goto Configuration -> Cat Scale 
+
+Check the Filtered value, and press each scale loadcel with your finger. Every loadcell should response the same.
+
+If some are inverted or respond 50% less, you have wired it wrong.
+
+* Goto Configuration -> Food scale
+
+See if the Filtered value of the food bowl responds.
+
+
+After that its time to place the food bowl and scale and calibrate.
+
+# Calibration
 
 
 
