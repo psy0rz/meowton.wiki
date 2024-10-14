@@ -12,6 +12,8 @@ An overview:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg?2)
 
+[High res version](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
+
 # Assembly
 
 I recommend soldering everything, instead of using breadboards. (Those are less reliable)
