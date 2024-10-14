@@ -10,9 +10,9 @@
 
 An overview:
 
-![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg?2)
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg?raw=true)
 
-[High res version](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
+[High res version](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg?raw=true)
 
 # Assembly
 
