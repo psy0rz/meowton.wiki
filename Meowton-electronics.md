@@ -8,7 +8,7 @@
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
 
-An overview, I'll try to make the next version less messy:
+An overview:
 
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg?2)
 
