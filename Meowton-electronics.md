@@ -10,7 +10,7 @@
 
 An overview, I'll try to make the next version less messy:
 
-![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg)
+![](https://github.com/psy0rz/meowton/blob/rpi/3d/electronics/overview.jpg?2)
 
 # Assembly
 
