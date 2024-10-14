@@ -8,7 +8,7 @@
   * https://www.aliexpress.com/w/wholesale-hx711.html
   * https://www.sparkfun.com/products/13879
 
-An overview:
+An overview (click to zoom):
 
 
 
