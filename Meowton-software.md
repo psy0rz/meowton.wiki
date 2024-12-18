@@ -23,7 +23,7 @@ For installation instructions, see end of this page.
 
 # Installation 
 
-NOTE: it probably works on all kinds of Raspberries and operating systems, but I only tested it on a RPI zero W 2 with Ubuntu server v22 64-bit.
+NOTE: you need at least a PI zero W 2, with a 64-bit operating system. 
 
 * Install your RPI with rpi-imager with `Ubuntu server v22 64-bit`
 
