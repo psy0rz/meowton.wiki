@@ -27,21 +27,20 @@ For installation instructions, see end of this page.
 
 * You need a Raspberry Pi Zero 2 (or higher/compatible raspberry.)
 
+
 * Use Raspberry Pi OS 64-bit. (i use the lite version so there is less cruft i have to disable)
 
 Use rpi-imager to install it to an sdcard. Dont forget to configure wifi and enable sshd access, in rpi-imager itself.
 
+Also pay attention to the hostname you specify: You will be able to access it via hostname.local (via MDNS)
+
 ## Install meowton
 
-* Clone this repository and go to the src directory
+* Install meowton like this:
+
 ```console
+apt install git podman-docker -y
 git clone https://github.com/psy0rz/meowton.git
-```
-
-* Install podman and build/start image:
-
-```console
-apt install podman-docker -y
 cd meowton/src
 ./podman-build.sh
 ```
@@ -49,6 +48,8 @@ cd meowton/src
 This will take a few minutes.
 
 This also makes sure it automaticly starts on reboot.
+
+
 
 * Connect to webinterface at port 80
 
