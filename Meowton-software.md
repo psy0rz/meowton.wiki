@@ -81,7 +81,6 @@ After that its time to place the food bowl and scale and calibrate.
 
 # Calibration
 
-
-
+(For now just follow the instructions in the web gui)
 
 
