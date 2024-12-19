@@ -49,6 +49,7 @@ This will take a few minutes.
 
 This also makes sure it automaticly starts on reboot.
 
+There will be a systemd service called meowton that you can stop and start if needed.
 
 
 * Connect to webinterface at port 80
