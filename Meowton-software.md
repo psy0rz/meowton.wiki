@@ -56,7 +56,7 @@ There will be a systemd service called meowton that you can stop and start if ne
 
 From there you should be able to calibrate both the cat scale and food scale.
 
-Note that you can use the mdns hostname to connect, for example: http://hostname.local
+Note that you can use the mdns hostname to connect, for example: http://meowton.local
 
 
 ## First run
