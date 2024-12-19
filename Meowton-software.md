@@ -23,18 +23,15 @@ For installation instructions, see end of this page.
 
 # Installation 
 
-NOTE: you need at least a PI zero W 2, with a 64-bit operating system. 
+## Preprare
 
-* Install your RPI with rpi-imager with `Ubuntu server v22 64-bit`
+* You need a Raspberry Pi Zero 2 (or higher/compatible raspberry.)
 
-Dont forget to configure wifi and enable sshd in rpi-imager.
+* Use Raspberry Pi OS 64-bit. (i use the lite version so there is less cruft i have to disable)
 
-* cleanup useless overhead on the RPI
+Use rpi-imager to install it to an sdcard. Dont forget to configure wifi and enable sshd access, in rpi-imager itself.
 
-```console
-apt purge snapd multipath-tools
-systemctl disable --now unattended-upgrades.service packagekit
-```
+## Install meowton
 
 * Clone this repository and go to the src directory
 ```console
