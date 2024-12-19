@@ -36,7 +36,8 @@ Also pay attention to the hostname you specify: You will be able to access it vi
 
 ## Install meowton
 
-* Install meowton like this:
+* Install meowton like this, as **root**:
+
 
 ```console
 apt install git podman-docker -y
@@ -50,7 +51,6 @@ This will take a few minutes.
 This also makes sure it automaticly starts on reboot.
 
 There will be a systemd service called meowton that you can stop and start if needed.
-
 
 * Connect to webinterface at port 80
 
