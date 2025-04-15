@@ -2,6 +2,8 @@
 
 The cat scale will measure the cat with great precision.
 
+One of the four loadcell holders:
+
 ![](https://github.com/psy0rz/meowton/blob/rpi/3d/catscale/drawing.png)
 
 
